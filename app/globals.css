@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #FFFFFF;
+  color: #111827;
+  font-weight: 400;
+}
+
+@layer components {
+  .container-max {
+    @apply mx-auto px-4 sm:px-6 lg:px-8;
+    max-width: 1280px;
+  }
+
+  .heading-hero {
+    font-family: 'Poppins', system-ui, sans-serif;
+    @apply text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold leading-tight tracking-tight;
+    color: #111827;
+  }
+
+  .heading-section {
+    font-family: 'Poppins', system-ui, sans-serif;
+    @apply text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight tracking-tight;
+    color: #111827;
+  }
+
+  .heading-card {
+    font-family: 'Poppins', system-ui, sans-serif;
+    @apply text-lg font-bold;
+    color: #111827;
+  }
+
+  .btn-primary {
+    @apply px-5 sm:px-7 py-2.5 sm:py-3.5 bg-[#16A34A] text-white rounded-lg sm:rounded-xl font-semibold transition-all duration-300 hover:bg-[#15803D] hover:shadow-xl hover:shadow-[#16A34A]/20 active:scale-95 text-sm sm:text-base min-h-[44px];
+  }
+
+  .btn-secondary {
+    @apply px-5 sm:px-7 py-2.5 sm:py-3.5 bg-white text-[#16A34A] border-2 border-[#16A34A] rounded-lg sm:rounded-xl font-semibold transition-all duration-300 hover:bg-[#F0FDF4] hover:shadow-lg text-sm sm:text-base min-h-[44px];
+  }
+
+  .btn-tertiary {
+    @apply px-6 py-2 text-[#111827] font-semibold hover:text-[#16A34A] transition-colors duration-300 border-b-2 border-transparent hover:border-[#16A34A];
+  }
+
+  .card {
+    @apply bg-white rounded-xl shadow-sm hover:shadow-md transition-all duration-300 p-6 sm:p-8 border border-[#E5E7EB];
+  }
+}
+
+@layer utilities {
+  .text-light {
+    font-weight: 300;
+  }
+
+  .text-regular {
+    font-weight: 400;
+  }
+
+  .text-medium {
+    font-weight: 500;
+  }
+
+  .text-bold {
+    font-weight: 600;
+  }
+
+  .underline-hover {
+    @apply relative inline-block;
+  }
+
+  .underline-hover::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #16A34A;
+    transition: width 0.3s ease;
+  }
+
+  .underline-hover:hover::after {
+    width: 100%;
+  }
+}
