@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { SITE_NAME, SITE_URL } from '@/lib/constants'
 import { ModalProvider } from '@/context/ModalContext'
+import { ThemeProvider } from 'next-themes'
 import SEOSchema from '@/components/seo-schema'
 import GoogleAnalytics from '@/components/google-analytics'
 import './globals.css'
@@ -33,14 +34,16 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         <SEOSchema />
       </head>
       <body suppressHydrationWarning>
-        <ModalProvider>
-          {children}
-        </ModalProvider>
+        <ThemeProvider attribute="class" defaultTheme="light" enableSystem>
+          <ModalProvider>
+            {children}
+          </ModalProvider>
+        </ThemeProvider>
         <GoogleAnalytics />
       </body>
     </html>
