@@ -3,19 +3,23 @@
 import { motion } from 'framer-motion'
 import { ArrowRight, Sparkles } from 'lucide-react'
 import { useModals } from '@/context/ModalContext'
+import { DottedSurface } from '@/components/ui/dotted-surface'
 
 export default function HeroSection() {
   const { setIsBookDemoOpen, setIsVideoOpen } = useModals()
 
   return (
     <section className="relative pt-16 pb-12 sm:pt-32 md:pt-40 sm:pb-24 md:pb-32 lg:pb-40 bg-gradient-to-br from-white via-white to-[#F0FDF4] overflow-hidden">
+      {/* Dotted surface background */}
+      <DottedSurface />
+
       {/* Animated gradient background */}
-      <div className="absolute inset-0 -z-10 overflow-hidden">
+      <div className="absolute inset-0 overflow-hidden" style={{ zIndex: 0 }}>
         <div className="absolute top-10 sm:top-20 left-5 sm:left-10 w-48 h-48 sm:w-72 sm:h-72 bg-[#16A34A]/5 rounded-full blur-3xl" />
         <div className="absolute bottom-5 sm:bottom-10 right-5 sm:right-10 w-56 h-56 sm:w-96 sm:h-96 bg-[#10B981]/5 rounded-full blur-3xl" />
       </div>
 
-      <div className="container-max px-3 sm:px-4 md:px-6 lg:px-8">
+      <div className="container-max px-3 sm:px-4 md:px-6 lg:px-8 relative" style={{ zIndex: 10 }}>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left Content */}
           <motion.div
