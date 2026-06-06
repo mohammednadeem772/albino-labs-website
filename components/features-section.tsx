@@ -247,10 +247,10 @@ export default function FeaturesSection() {
             <span className="text-xs sm:text-sm font-semibold text-[#16A34A]">12 Powerful Modules</span>
           </motion.div>
 
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-[#111827] mb-4 sm:mb-6 leading-tight">
+          <h2 className="heading-section mb-4 sm:mb-6">
             Everything You Need
           </h2>
-          <p className="text-base sm:text-lg md:text-xl text-[#6B7280] font-light max-w-3xl mx-auto px-2">
+          <p className="body-lg max-w-3xl mx-auto px-2 text-[#6B7280]">
             Complete clinic management from patient intake to billing. All integrated. All seamless. Enterprise-grade security.
           </p>
         </motion.div>
@@ -260,7 +260,7 @@ export default function FeaturesSection() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="flex flex-wrap justify-center gap-2 sm:gap-3 mb-14 sm:mb-20 px-2"
+          className="flex flex-wrap justify-center gap-2 sm:gap-3 mb-12 sm:mb-16 md:mb-20 px-2 overflow-x-auto pb-2"
         >
           {categories.map((category) => (
             <motion.button
@@ -322,10 +322,10 @@ export default function FeaturesSection() {
                     </motion.div>
 
                     {/* Title and Description */}
-                    <h3 className="text-2xl font-bold text-[#111827] mb-2 group-hover:text-[#16A34A] transition-colors">
+                    <h3 className="heading-card mb-2 group-hover:text-[#16A34A] transition-colors">
                       {feature.title}
                     </h3>
-                    <p className="text-[#6B7280] font-light leading-relaxed flex-grow mb-6">
+                    <p className="body-base text-[#6B7280] flex-grow mb-6">
                       {feature.description}
                     </p>
 

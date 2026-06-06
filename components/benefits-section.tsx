@@ -55,11 +55,11 @@ export default function BenefitsSection() {
           >
             <span className="text-sm font-semibold text-[#16A34A] uppercase tracking-wider">Why Choose AlbinoLabs</span>
           </motion.div>
-          <h2 className="text-5xl sm:text-6xl font-bold text-[#111827] mb-6 leading-tight">
-            Built For Healthcare Providers
+          <h2 className="heading-section mb-6">
+            Measurable Impact. Real Results.
           </h2>
-          <p className="text-xl text-[#6B7280] font-light max-w-3xl mx-auto">
-            Designed with input from leading clinics and hospitals. Trusted by 500+ healthcare providers across India.
+          <p className="body-lg max-w-3xl mx-auto text-[#6B7280]">
+            From reducing paperwork to improving patient outcomes, AlbinoLabs delivers healthcare-specific solutions that clinics actually need.
           </p>
         </motion.div>
 
@@ -125,12 +125,39 @@ export default function BenefitsSection() {
           })}
         </motion.div>
 
-        {/* Bottom CTA */}
+        {/* Healthcare Impact Metrics */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.4 }}
-          className="text-center mt-16"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-24 mb-16"
+        >
+          {[
+            { metric: '67%', label: 'Faster operations', icon: '⚡' },
+            { metric: '2M+', label: 'Patients managed', icon: '👥' },
+            { metric: '99.9%', label: 'Uptime SLA', icon: '🔒' },
+            { metric: '24/7', label: 'Expert support', icon: '🤝' }
+          ].map((item, idx) => (
+            <motion.div
+              key={item.label}
+              initial={{ opacity: 0, y: 10 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.5 + idx * 0.1 }}
+              className="text-center p-6 rounded-xl border border-[#E5E7EB] bg-white hover:bg-[#F9FAFB] transition-colors"
+            >
+              <div className="text-4xl mb-2">{item.icon}</div>
+              <div className="text-3xl font-bold text-[#16A34A] mb-1">{item.metric}</div>
+              <div className="text-sm text-[#6B7280]">{item.label}</div>
+            </motion.div>
+          ))}
+        </motion.div>
+
+        {/* Bottom CTA */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.5 }}
+          className="text-center"
         >
           <p className="text-[#6B7280] text-lg mb-6">
             Ready to see how AlbinoLabs can transform your clinic?

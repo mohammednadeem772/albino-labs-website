@@ -43,10 +43,10 @@ export default function VisionSection() {
           className="text-center mb-12 sm:mb-16 md:mb-20"
         >
           <span className="text-xs sm:text-sm font-semibold text-[#16A34A] uppercase tracking-wider px-3 py-1.5 bg-[#ECFDF5] rounded-full inline-block mb-4 sm:mb-6">Our Vision</span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-[#111827] mb-4 sm:mb-6 leading-tight">
+          <h2 className="heading-section mb-4 sm:mb-6">
             The Future of <span className="bg-gradient-to-r from-[#16A34A] to-[#10B981] bg-clip-text text-transparent">Healthcare Technology</span>
           </h2>
-          <p className="text-sm sm:text-base md:text-lg text-[#6B7280] font-light max-w-3xl mx-auto px-2">
+          <p className="body-lg max-w-3xl mx-auto px-2 text-[#6B7280]">
             We envision a world where healthcare management is so intuitive and efficient that clinics can focus entirely on providing exceptional patient care.
           </p>
         </motion.div>

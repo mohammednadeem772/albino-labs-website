@@ -43,15 +43,15 @@ export default function AboutSection() {
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.7 }}
           >
-            <span className="text-xs sm:text-sm font-semibold text-[#16A34A] uppercase tracking-wider px-3 py-1.5 bg-[#ECFDF5] rounded-full inline-block mb-4 sm:mb-6">About AlbinoLabs</span>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-5xl font-bold text-[#111827] mb-4 sm:mb-6 leading-tight">
+            <span className="text-xs sm:text-sm font-semibold text-[#16A34A] uppercase tracking-wider px-3 py-1.5 bg-[#ECFDF5] rounded-full inline-block mb-4 sm:mb-6">Our Story</span>
+            <h2 className="heading-section mb-4 sm:mb-6">
               Transforming Healthcare, <span className="bg-gradient-to-r from-[#16A34A] to-[#10B981] bg-clip-text text-transparent">One Clinic at a Time</span>
             </h2>
-            <p className="text-[#6B7280] text-sm sm:text-base md:text-lg leading-relaxed mb-6 sm:mb-8">
-              Founded with a mission to simplify healthcare operations, AlbinoLabs has been empowering clinics and hospitals across India with cutting-edge technology. We believe healthcare providers deserve tools that match the complexity of their work without adding more complexity.
+            <p className="body-lg text-[#6B7280] mb-6 sm:mb-8">
+              AlbinoLabs was founded by healthcare technologists who witnessed firsthand the chaos of fragmented clinic operations. We saw doctors spending hours on paperwork instead of patient care, inventory getting lost in spreadsheets, and vital data scattered across incompatible systems.
             </p>
-            <p className="text-[#6B7280] text-sm sm:text-base md:text-lg leading-relaxed mb-8">
-              Our platform has helped over 500 healthcare providers manage millions of patient interactions, improving care quality and reducing administrative burden.
+            <p className="body-lg text-[#6B7280] mb-8">
+              Today, 500+ clinics and hospitals across India trust AlbinoLabs to manage their entire operations—from patient intake to prescriptions to pharmacy inventory. We've helped healthcare providers reclaim thousands of hours and focus on what matters: better patient care.
             </p>
 
             {/* Stats */}

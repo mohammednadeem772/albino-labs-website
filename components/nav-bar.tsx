@@ -13,6 +13,7 @@ export default function NavBar() {
   const navItems = [
     { label: 'Features', href: '#features' },
     { label: 'How it Works', href: '#workflow' },
+    { label: 'About', href: '#about' },
     { label: 'Pricing', href: '#pricing' },
     { label: 'FAQ', href: '#faq' }
   ]

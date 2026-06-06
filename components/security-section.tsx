@@ -1,50 +1,175 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Shield, Lock, Eye, Radio } from 'lucide-react'
+import { Shield, Lock, Eye, Radio, CheckCircle2, Database } from 'lucide-react'
 
 const SECURITY_FEATURES = [
-  { icon: Shield, title: 'JWT Authentication', desc: 'Token-based secure authentication with refresh tokens' },
-  { icon: Eye, title: 'Role-Based Access', desc: '165+ permissions across 12 system roles' },
-  { icon: Lock, title: 'Tenant Isolation', desc: 'Database-level isolation per clinic/company' },
-  { icon: Radio, title: 'Encrypted Credentials', desc: 'AES-256-GCM encryption for all secrets' }
+  {
+    icon: Shield,
+    title: 'JWT Authentication',
+    desc: 'Token-based secure authentication with refresh tokens and 24-hour expiry',
+    details: 'Industry-standard JWT tokens with automatic refresh mechanism'
+  },
+  {
+    icon: Eye,
+    title: 'Role-Based Access',
+    desc: '165+ granular permissions across 12 system roles',
+    details: 'Fine-grained access control with custom role creation'
+  },
+  {
+    icon: Database,
+    title: 'Tenant Isolation',
+    desc: 'Database-level isolation per clinic/company',
+    details: 'Multi-tenant architecture with complete data separation'
+  },
+  {
+    icon: Lock,
+    title: 'AES-256 Encryption',
+    desc: 'Military-grade AES-256-GCM encryption for all credentials',
+    details: 'All SMTP and storage credentials encrypted at rest'
+  },
+  {
+    icon: Radio,
+    title: 'Audit Logs',
+    desc: 'Complete audit trail of all user actions and data changes',
+    details: 'Compliance-ready activity tracking and reporting'
+  },
+  {
+    icon: CheckCircle2,
+    title: 'Rate Limiting',
+    desc: 'Automatic rate limiting to prevent abuse and attacks',
+    details: 'Per-IP and per-user request throttling'
+  }
 ]
+
+const containerVariants = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: {
+      staggerChildren: 0.06,
+      delayChildren: 0.1
+    }
+  }
+}
+
+const itemVariants = {
+  hidden: { opacity: 0, y: 20 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.6, ease: 'easeOut' }
+  }
+}
 
 export default function SecuritySection() {
   return (
-    <section className="py-20 sm:py-28 bg-[#F8FAFC]">
-      <div className="container-max">
+    <section className="py-20 sm:py-28 md:py-40 bg-gradient-to-b from-[#F8FAFC] via-white to-[#F8FAFC] overflow-hidden relative">
+      {/* Background elements */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <div className="absolute -top-40 right-0 w-96 h-96 bg-[#16A34A]/3 rounded-full blur-3xl opacity-40" />
+        <div className="absolute -bottom-32 left-0 w-80 h-80 bg-[#10B981]/3 rounded-full blur-3xl opacity-40" />
+      </div>
+
+      <div className="container-max relative z-10">
+        {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          transition={{ duration: 0.7 }}
+          className="text-center mb-16 sm:mb-20 md:mb-24"
         >
-          <h2 className="heading-section mb-4">Security & Compliance</h2>
-          <p className="text-lg text-[#6B7280] font-light">Enterprise-grade security with healthcare compliance</p>
+          <motion.div
+            initial={{ opacity: 0, scale: 0.9 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.6, delay: 0.1 }}
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-[#ECFDF5] to-[#D1FAE5] border border-[#A7F3D0] mb-6 sm:mb-8 shadow-sm"
+          >
+            <span className="text-xs sm:text-sm font-semibold text-[#16A34A] uppercase tracking-wider">Security & Compliance</span>
+          </motion.div>
+
+          <h2 className="heading-section mb-6 sm:mb-8 px-2">
+            Your Data is <span className="bg-gradient-to-r from-[#16A34A] to-[#10B981] bg-clip-text text-transparent">Always Protected</span>
+          </h2>
+
+          <p className="body-lg max-w-3xl mx-auto px-4 text-[#6B7280]">
+            Enterprise-grade security with healthcare compliance. Medical records protected with industry-standard encryption and audit trails.
+          </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {SECURITY_FEATURES.map((feature, idx) => {
+        {/* Security Features Grid */}
+        <motion.div
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 mb-16 sm:mb-20"
+          variants={containerVariants}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: '-100px' }}
+        >
+          {SECURITY_FEATURES.map((feature) => {
             const Icon = feature.icon
             return (
               <motion.div
                 key={feature.title}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: idx * 0.08 }}
-                whileHover={{ y: -4 }}
-                className="card text-center group"
+                variants={itemVariants}
+                whileHover={{ y: -8, transition: { duration: 0.3 } }}
+                className="group"
               >
-                <div className="mb-4 inline-block p-3 bg-[#ECFDF5] rounded-lg group-hover:bg-[#D1FAE5] transition-colors">
-                  <Icon className="text-[#16A34A]" size={24} />
+                <div className="relative h-full bg-white rounded-2xl p-8 border border-[#E5E7EB] hover:border-[#16A34A]/40 shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col">
+                  {/* Top accent line */}
+                  <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#16A34A] to-[#10B981] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
+
+                  {/* Icon container */}
+                  <motion.div
+                    className="mb-6 inline-flex h-16 w-16 items-center justify-center rounded-xl bg-gradient-to-br from-[#ECFDF5] to-[#D1FAE5] shadow-md group-hover:shadow-lg transition-all duration-300"
+                    whileHover={{ scale: 1.15, rotate: 8 }}
+                  >
+                    <Icon size={32} className="text-[#16A34A] group-hover:text-[#10B981] transition-colors" />
+                  </motion.div>
+
+                  {/* Content */}
+                  <h3 className="heading-card mb-2 group-hover:text-[#16A34A] transition-colors">
+                    {feature.title}
+                  </h3>
+                  <p className="body-sm text-[#6B7280] mb-3">
+                    {feature.desc}
+                  </p>
+                  <p className="text-[#9CA3AF] text-sm flex-grow pb-4 border-b border-[#E5E7EB] group-hover:border-[#16A34A]/20 transition-colors">
+                    {feature.details}
+                  </p>
+
+                  {/* Checkmark */}
+                  <motion.div
+                    className="mt-4 flex items-center text-[#16A34A] text-sm font-semibold gap-2 opacity-0 group-hover:opacity-100 transition-opacity"
+                    initial={{ opacity: 0 }}
+                    whileHover={{ x: 4 }}
+                  >
+                    <CheckCircle2 size={18} />
+                    <span>Enterprise-ready</span>
+                  </motion.div>
                 </div>
-                <h3 className="heading-card mb-2">{feature.title}</h3>
-                <p className="text-[#6B7280] text-sm font-light">{feature.desc}</p>
               </motion.div>
             )
           })}
-        </div>
+        </motion.div>
+
+        {/* Bottom CTA */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.3 }}
+          className="text-center"
+        >
+          <p className="text-[#6B7280] mb-6 text-base sm:text-lg">
+            Need compliance certification details? Let's discuss security requirements.
+          </p>
+          <motion.button
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+            className="btn-secondary"
+          >
+            Request Security Overview
+          </motion.button>
+        </motion.div>
       </div>
     </section>
   )

@@ -26,7 +26,7 @@ export default function Footer() {
               className="lg:col-span-1"
             >
               <div className="mb-6">
-                <h3 className="text-2xl font-bold text-[#16A34A] mb-2">AlbinoLabs</h3>
+                <h3 className="text-2xl font-bold text-[#16A34A] mb-2" style={{fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"}}>AlbinoLabs</h3>
                 <p className="text-sm text-gray-400">Modern Healthcare OS</p>
               </div>
               <div className="space-y-3 mb-6">
@@ -78,7 +78,7 @@ export default function Footer() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1 }}
             >
-              <h4 className="font-bold text-white mb-4">Product</h4>
+              <h4 className="font-bold text-white mb-4" style={{fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"}}>Product</h4>
               <ul className="space-y-3">
                 <li><a href="#features" className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">Features</a></li>
                 <li><a href="#pricing" className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">Pricing</a></li>

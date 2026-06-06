@@ -24,6 +24,8 @@ import PartnersSection from '@/components/partners-section'
 import AboutSection from '@/components/about-section'
 import VisionSection from '@/components/vision-section'
 import TeamSection from '@/components/team-section'
+import TrustCredibilitySection from '@/components/trust-credibility-section'
+import StatisticsSection from '@/components/statistics-section'
 
 export default function Home() {
   const { isBookDemoOpen, setIsBookDemoOpen, isContactOpen, setIsContactOpen, isVideoOpen, setIsVideoOpen } = useModals()
@@ -34,6 +36,7 @@ export default function Home() {
       <section id="hero">
         <HeroSection />
       </section>
+      <StatisticsSection />
       <section id="features">
         <FeaturesSection />
       </section>
@@ -44,6 +47,7 @@ export default function Home() {
         <DemoCTASection />
       </section>
       <ProductShowcaseSection />
+      <TrustCredibilitySection />
       <DemoVideoSection />
       <ProblemSection />
       <SolutionSection />
@@ -53,9 +57,15 @@ export default function Home() {
         <PricingSection />
       </section>
       <PartnersSection />
-      <AboutSection />
-      <VisionSection />
-      <TeamSection />
+      <section id="about">
+        <AboutSection />
+      </section>
+      <section id="vision">
+        <VisionSection />
+      </section>
+      <section id="team">
+        <TeamSection />
+      </section>
       <section id="faq">
         <FAQSection />
       </section>

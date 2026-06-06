@@ -25,11 +25,11 @@ export default function DemoVideoSection() {
           >
             <span className="text-xs sm:text-sm font-semibold text-[#16A34A] uppercase tracking-wider">Demo Video</span>
           </motion.div>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-[#111827] mb-4 sm:mb-6 leading-tight">
+          <h2 className="heading-section mb-4 sm:mb-6">
             See AlbinoLabs In Action
           </h2>
-          <p className="text-sm sm:text-base md:text-lg text-[#6B7280] font-light max-w-3xl mx-auto px-2">
-            Watch a 2-minute overview of how AlbinoLabs streamlines clinic operations
+          <p className="body-lg max-w-3xl mx-auto px-2 text-[#6B7280]">
+            A 2-minute overview showing how AlbinoLabs transforms clinic operations from chaos to clarity
           </p>
         </motion.div>
 

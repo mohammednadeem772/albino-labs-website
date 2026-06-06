@@ -107,10 +107,10 @@ export default function PatientJourneySection() {
           >
             <span className="text-xs sm:text-sm font-semibold text-[#16A34A] uppercase tracking-wider px-3 py-1.5 bg-[#ECFDF5] rounded-full">✨ Complete Workflow</span>
           </motion.div>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-[#111827] mb-4 sm:mb-6 leading-tight">
+          <h2 className="heading-section mb-4 sm:mb-6">
             Seamless Patient <span className="bg-gradient-to-r from-[#16A34A] to-[#10B981] bg-clip-text text-transparent">Journey</span>
           </h2>
-          <p className="text-sm sm:text-base md:text-lg text-[#6B7280] font-light max-w-3xl mx-auto px-2">
+          <p className="body-base max-w-3xl mx-auto px-2 text-[#6B7280]">
             Every step optimized for speed, accuracy, and patient satisfaction. From first contact to follow-up care.
           </p>
         </motion.div>
@@ -151,10 +151,10 @@ export default function PatientJourneySection() {
                     </motion.div>
 
                     {/* Content */}
-                    <h3 className="text-xl font-bold text-[#111827] mb-2 group-hover:text-[#16A34A] transition-colors">
+                    <h3 className="heading-card mb-2 group-hover:text-[#16A34A] transition-colors">
                       {step.title}
                     </h3>
-                    <p className="text-[#6B7280] text-sm font-light mb-4">
+                    <p className="body-sm text-[#6B7280] mb-4">
                       {step.description}
                     </p>
                     <p className="text-[#6B7280] text-xs leading-relaxed mb-4 pb-4 border-b border-[#E5E7EB] group-hover:border-[#16A34A]/20 transition-colors">

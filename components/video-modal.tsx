@@ -47,16 +47,16 @@ export default function VideoModal({ isOpen, onClose }: VideoModalProps) {
             </button>
 
             <div className="w-full bg-black rounded-2xl overflow-hidden shadow-2xl border border-white/10">
-              <div className="aspect-video bg-black flex items-center justify-center">
-                <iframe
-                  width="100%"
-                  height="100%"
-                  src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1&controls=1"
-                  title="AlbinoLabs Demo Video"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                  className="w-full h-full"
-                />
+              <div className="aspect-video bg-gradient-to-br from-[#1F2937] to-[#111827] flex items-center justify-center">
+                {/* TODO: Replace with real demo video URL when available */}
+                {/* Example YouTube embed: src="https://www.youtube.com/embed/YOUR_VIDEO_ID?autoplay=1" */}
+                {/* Example Vimeo embed: src="https://player.vimeo.com/video/YOUR_VIDEO_ID?autoplay=1" */}
+                <div className="text-center px-8">
+                  <div className="text-6xl mb-6">🎬</div>
+                  <h3 className="text-2xl font-bold text-white mb-3">Product Demo Video</h3>
+                  <p className="text-gray-300 text-lg mb-4">Demo video coming soon!</p>
+                  <p className="text-gray-400 text-sm">We're preparing a comprehensive walkthrough of AlbinoLabs features. Check back soon!</p>
+                </div>
               </div>
             </div>
           </motion.div>

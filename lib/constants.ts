@@ -84,6 +84,26 @@ export const FAQS = [
   {
     q: 'Can I try before buying?',
     a: 'Absolutely. Schedule a demo or book a trial to see the full platform in action with your clinic\'s workflows.'
+  },
+  {
+    q: 'What is the onboarding process?',
+    a: 'Our onboarding team provides setup, data migration, user training, and 24/7 support. Typical onboarding takes 1-2 weeks depending on clinic size.'
+  },
+  {
+    q: 'Do you offer a free trial?',
+    a: 'Yes! All plans include a 30-day free trial with full access. No credit card required. If you like it, you\'re all set. If not, no charge.'
+  },
+  {
+    q: 'Can I migrate my data from my existing system?',
+    a: 'Yes. We handle secure data migration from legacy systems. Our team works with you to ensure a smooth transition with zero data loss.'
+  },
+  {
+    q: 'What support and training do you provide?',
+    a: 'Email, chat, and phone support available based on your plan. We offer free initial training sessions and comprehensive knowledge base documentation.'
+  },
+  {
+    q: 'Can you develop custom features for our clinic?',
+    a: 'Yes. We offer custom development services on Enterprise plans. Our technical team can build tailored solutions for your specific workflows.'
   }
 ]
 

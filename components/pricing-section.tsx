@@ -1,5 +1,6 @@
 'use client'
 
+import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { ArrowRight, Check } from 'lucide-react'
 import { useModals } from '@/context/ModalContext'
@@ -65,7 +66,16 @@ const PRICING_TIERS = [
 ]
 
 export default function PricingSection() {
+  const [isAnnual, setIsAnnual] = useState(false)
   const { setIsBookDemoOpen } = useModals()
+
+  // Calculate annual prices (20% discount)
+  const getPrice = (monthlyPrice: string, isAnnual: boolean) => {
+    if (!isAnnual || monthlyPrice === 'Custom') return monthlyPrice
+    const monthly = parseInt(monthlyPrice.replace('₹', '').replace(',', ''))
+    const annual = Math.round(monthly * 12 * 0.8)
+    return `₹${annual.toLocaleString()}`
+  }
 
   return (
     <section className="py-16 sm:py-24 md:py-32 bg-gradient-to-b from-white via-[#FAFBFF] to-white overflow-hidden">
@@ -85,12 +95,44 @@ export default function PricingSection() {
           >
             <span className="text-xs sm:text-sm font-semibold text-[#16A34A] uppercase tracking-wider">Pricing</span>
           </motion.div>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-[#111827] mb-4 sm:mb-6 leading-tight">
+          <h2 className="heading-section mb-4 sm:mb-6">
             Simple, Transparent Pricing
           </h2>
-          <p className="text-sm sm:text-base md:text-lg text-[#6B7280] font-light max-w-3xl mx-auto px-2">
+          <p className="body-base max-w-3xl mx-auto px-2 text-[#6B7280]">
             Choose the perfect plan for your clinic. All plans include a 30-day free trial. No credit card required.
           </p>
+
+          {/* Pricing Toggle */}
+          <motion.div
+            initial={{ opacity: 0, y: 10 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+            className="flex items-center justify-center gap-4 mt-8"
+          >
+            <span className={`font-semibold transition-colors ${!isAnnual ? 'text-[#111827]' : 'text-[#9CA3AF]'}`}>
+              Monthly
+            </span>
+            <button
+              onClick={() => setIsAnnual(!isAnnual)}
+              className={`relative inline-flex h-8 w-14 items-center rounded-full transition-colors ${
+                isAnnual ? 'bg-[#16A34A]' : 'bg-[#E5E7EB]'
+              }`}
+            >
+              <span
+                className={`inline-block h-7 w-7 transform rounded-full bg-white transition-transform ${
+                  isAnnual ? 'translate-x-7' : 'translate-x-0.5'
+                }`}
+              />
+            </button>
+            <span className={`font-semibold transition-colors ${isAnnual ? 'text-[#111827]' : 'text-[#9CA3AF]'}`}>
+              Annual
+            </span>
+            {isAnnual && (
+              <span className="ml-2 px-3 py-1 rounded-full bg-[#ECFDF5] text-[#16A34A] font-bold text-xs">
+                Save 20%
+              </span>
+            )}
+          </motion.div>
         </motion.div>
 
         {/* Pricing Cards */}
@@ -131,18 +173,29 @@ export default function PricingSection() {
 
                 {/* Tier Name & Description */}
                 <div className={`mb-6 sm:mb-8 ${tier.popular ? 'pt-2 sm:pt-4' : ''}`}>
-                  <h3 className="text-xl sm:text-2xl font-bold text-[#111827] mb-1.5 sm:mb-2">{tier.name}</h3>
-                  <p className="text-[#6B7280] font-light text-xs sm:text-sm leading-relaxed">{tier.description}</p>
+                  <h3 className="heading-feature mb-1.5 sm:mb-2">{tier.name}</h3>
+                  <p className="body-sm text-[#6B7280]">{tier.description}</p>
                 </div>
 
                 {/* Pricing */}
                 <div className="mb-6 sm:mb-8">
                   <div className="flex items-baseline gap-2 mb-2">
-                    <span className="text-4xl sm:text-5xl font-bold text-[#111827]">{tier.price}</span>
-                    {tier.period !== 'pricing' && <span className="text-xs sm:text-sm text-[#6B7280]">{tier.period}</span>}
+                    <span className="text-4xl sm:text-5xl font-bold text-[#111827]">
+                      {getPrice(tier.price, isAnnual)}
+                    </span>
+                    {tier.period !== 'pricing' && (
+                      <span className="text-xs sm:text-sm text-[#6B7280]">
+                        {isAnnual ? '/year' : '/month'}
+                      </span>
+                    )}
                   </div>
                   <p className="text-xs sm:text-sm text-[#9CA3AF]">
-                    {tier.period === 'pricing' ? 'Talk to our team' : 'Billed monthly. Save 20% on annual.'}
+                    {tier.period === 'pricing'
+                      ? 'Talk to our team'
+                      : isAnnual
+                        ? 'Billed annually. 20% savings!'
+                        : 'Billed monthly. Switch to annual to save 20%.'
+                    }
                   </p>
                 </div>
 

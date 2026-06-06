@@ -48,10 +48,10 @@ export default function FAQSection() {
           >
             <span className="text-sm font-semibold text-[#16A34A] uppercase tracking-wider">Frequently Asked Questions</span>
           </motion.div>
-          <h2 className="text-5xl sm:text-6xl font-bold text-[#111827] mb-6 leading-tight">
+          <h2 className="heading-section mb-6">
             Questions? We've Got Answers
           </h2>
-          <p className="text-xl text-[#6B7280] font-light max-w-3xl mx-auto">
+          <p className="body-lg max-w-3xl mx-auto text-[#6B7280]">
             Everything you need to know about implementing AlbinoLabs at your clinic
           </p>
         </motion.div>
