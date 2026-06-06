@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import { SITE_NAME, SITE_URL } from '@/lib/constants'
 import { ModalProvider } from '@/context/ModalContext'
+import SEOSchema from '@/components/seo-schema'
+import GoogleAnalytics from '@/components/google-analytics'
 import './globals.css'
 
 export const revalidate = 0
@@ -32,10 +34,14 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <head>
+        <SEOSchema />
+      </head>
       <body suppressHydrationWarning>
         <ModalProvider>
           {children}
         </ModalProvider>
+        <GoogleAnalytics />
       </body>
     </html>
   )

@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { X, Mail, Phone, Building2, Loader2, Check, Shield } from 'lucide-react'
+import { trackCTAClick, trackFormSubmit } from '@/lib/analytics'
 
 interface BookDemoModalProps {
   isOpen: boolean
@@ -72,6 +73,10 @@ export default function BookDemoModal({ isOpen, onClose }: BookDemoModalProps) {
     setLoading(true)
 
     try {
+      // Track form submission
+      trackFormSubmit('book_demo', true)
+      trackCTAClick('book_demo_submit', 'demo_modal')
+
       // Show success immediately
       setSubmitted(true)
 

@@ -168,13 +168,26 @@ export default function ProductShowcaseSection() {
 
                     {/* Image card */}
                     <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-[#E5E7EB] group-hover:border-[#16A34A]/30 transition-all bg-black">
-                      <div className={`w-full aspect-video bg-gradient-to-br ${showcase.color} flex items-center justify-center group-hover:scale-105 transition-transform duration-300 relative`}>
-                        <div className="text-center z-10">
-                          <Icon size={48} className="text-[#16A34A] mx-auto mb-4" />
-                          <p className="text-[#111827] font-semibold text-lg">{showcase.title}</p>
-                          <p className="text-[#6B7280] text-sm mt-2">(Screenshot coming soon)</p>
+                      <picture>
+                        <source srcSet={`${showcase.image}?w=1200&h=675&auto=format&q=80`} type="image/webp" />
+                        <img
+                          src={showcase.image}
+                          alt={showcase.title}
+                          className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-300"
+                          loading="lazy"
+                          width="1200"
+                          height="675"
+                        />
+                      </picture>
+                      {/* Fallback placeholder if image not found */}
+                      <noscript>
+                        <div className={`w-full aspect-video bg-gradient-to-br ${showcase.color} flex items-center justify-center`}>
+                          <div className="text-center">
+                            <Icon size={48} className="text-[#16A34A] mx-auto mb-4" />
+                            <p className="text-[#111827] font-semibold text-lg">{showcase.title}</p>
+                          </div>
                         </div>
-                      </div>
+                      </noscript>
                       {/* Overlay gradient */}
                       <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                     </div>
@@ -205,15 +218,16 @@ export default function ProductShowcaseSection() {
               className="bg-white rounded-3xl shadow-2xl max-w-4xl w-full overflow-hidden"
             >
               {/* Image Header */}
-              <div className={`relative h-64 sm:h-96 overflow-hidden bg-gradient-to-br ${selectedShowcase.color} flex items-center justify-center`}>
-                <div className="text-center z-10">
-                  <selectedShowcase.icon size={56} className="text-[#16A34A] mx-auto mb-4" />
-                  <p className="text-[#111827] font-semibold text-xl">{selectedShowcase.title}</p>
-                  <p className="text-[#6B7280] text-base mt-2">(Screenshot coming soon)</p>
-                </div>
+              <div className={`relative h-64 sm:h-96 overflow-hidden bg-black`}>
+                <img
+                  src={selectedShowcase.image}
+                  alt={selectedShowcase.title}
+                  className="w-full h-full object-cover"
+                  loading="eager"
+                />
                 <button
                   onClick={() => setSelectedShowcase(null)}
-                  className="absolute top-6 right-6 p-2 hover:bg-white/20 rounded-full transition-colors z-10 bg-white/10 backdrop-blur-sm"
+                  className="absolute top-6 right-6 p-2 hover:bg-white/20 rounded-full transition-colors z-10 bg-black/40 backdrop-blur-sm"
                 >
                   <X size={24} className="text-white" />
                 </button>
