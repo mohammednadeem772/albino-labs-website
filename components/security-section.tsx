@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion'
 import { Shield, Lock, Eye, Radio, CheckCircle2, Database } from 'lucide-react'
+import { useModals } from '@/context/ModalContext'
 
 const SECURITY_FEATURES = [
   {
@@ -63,6 +64,8 @@ const itemVariants = {
 }
 
 export default function SecuritySection() {
+  const { setIsBookDemoOpen } = useModals()
+
   return (
     <section className="py-20 sm:py-28 md:py-40 bg-gradient-to-b from-[#F8FAFC] via-white to-[#F8FAFC] overflow-hidden relative">
       {/* Background elements */}
@@ -165,6 +168,7 @@ export default function SecuritySection() {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
+            onClick={() => setIsBookDemoOpen(true)}
             className="btn-secondary"
           >
             Request Security Overview
