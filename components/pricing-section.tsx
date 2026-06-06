@@ -78,14 +78,14 @@ export default function PricingSection() {
   }
 
   return (
-    <section className="py-16 sm:py-24 md:py-32 bg-gradient-to-b from-white via-[#FAFBFF] to-white overflow-hidden">
+    <section className="py-12 sm:py-16 md:py-24 bg-gradient-to-b from-white via-[#FAFBFF] to-white overflow-hidden">
       <div className="container-max">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
-          className="text-center mb-14 sm:mb-20"
+          className="text-center mb-10 sm:mb-14"
         >
           <motion.div
             initial={{ opacity: 0 }}
@@ -136,7 +136,7 @@ export default function PricingSection() {
         </motion.div>
 
         {/* Pricing Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-7 md:gap-8 lg:gap-6 px-1">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6 md:gap-6 lg:gap-5 px-1 mb-10 sm:mb-14">
           {PRICING_TIERS.map((tier, idx) => (
             <motion.div
               key={tier.name}
@@ -253,7 +253,7 @@ export default function PricingSection() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.4 }}
-          className="mt-14 sm:mt-20 text-center px-4"
+          className="mt-8 sm:mt-12 text-center px-4"
         >
           <p className="text-[#6B7280] text-sm sm:text-base md:text-lg">
             Have questions? Check our <a href="#faq" className="text-[#16A34A] font-semibold hover:text-[#15803D] transition-colors">FAQ</a> or <a href="#" className="text-[#16A34A] font-semibold hover:text-[#15803D] transition-colors">contact sales</a>

@@ -83,26 +83,6 @@ export default function HeroSection() {
               </motion.button>
             </motion.div>
 
-            {/* Trust signals */}
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.7, delay: 0.6 }}
-              className="mt-10 sm:mt-12 pt-6 sm:pt-8 border-t border-[#E5E7EB] flex flex-col sm:flex-row gap-6 sm:gap-8"
-            >
-              <div className="flex-1">
-                <div className="text-2xl sm:text-3xl font-bold text-[#16A34A]">500+</div>
-                <div className="text-xs sm:text-sm text-[#6B7280] mt-1.5 font-medium">Active Clinics</div>
-              </div>
-              <div className="flex-1">
-                <div className="text-2xl sm:text-3xl font-bold text-[#16A34A]">50K+</div>
-                <div className="text-xs sm:text-sm text-[#6B7280] mt-1.5 font-medium">Patients Managed</div>
-              </div>
-              <div className="flex-1">
-                <div className="text-2xl sm:text-3xl font-bold text-[#16A34A]">99.9%</div>
-                <div className="text-xs sm:text-sm text-[#6B7280] mt-1.5 font-medium">Uptime SLA</div>
-              </div>
-            </motion.div>
           </motion.div>
 
           {/* Right Embedded Video */}
