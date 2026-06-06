@@ -166,8 +166,8 @@ export default function FAQSection() {
           className="mt-16 text-center"
         >
           <div className="bg-gradient-to-r from-[#ECFDF5] to-[#D1FAE5] rounded-2xl p-8 sm:p-12 border border-[#D1FAE5]">
-            <h3 className="text-2xl font-bold text-[#111827] mb-4">Still have questions?</h3>
-            <p className="text-[#6B7280] mb-6 text-lg">
+            <h3 className="heading-subsection mb-4">Still have questions?</h3>
+            <p className="body-lg text-[#6B7280] mb-6">
               Our support team is here to help. Reach out to us anytime.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
