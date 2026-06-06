@@ -25,9 +25,6 @@ const nextConfig: NextConfig = {
   // Compression settings
   compress: true,
 
-  // Generate ETags for browser caching
-  generateEtags: true,
-
   // Production optimizations
   productionBrowserSourceMaps: false,
 
@@ -56,10 +53,6 @@ const nextConfig: NextConfig = {
           {
             key: 'Permissions-Policy',
             value: 'camera=(), microphone=(), geolocation=()',
-          },
-          {
-            key: 'Strict-Transport-Security',
-            value: 'max-age=31536000; includeSubDomains',
           },
         ],
       },
@@ -111,38 +104,6 @@ const nextConfig: NextConfig = {
     ]
   },
 
-  // Custom webpack config for optimizations
-  webpack: (config, { isServer }) => {
-    if (!isServer) {
-      config.optimization = {
-        ...config.optimization,
-        splitChunks: {
-          chunks: 'all',
-          cacheGroups: {
-            default: false,
-            vendors: false,
-            // Vendor chunk for node_modules
-            vendor: {
-              filename: 'chunks/vendor.js',
-              test: /node_modules/,
-              priority: 10,
-              reuseExistingChunk: true,
-              enforce: true,
-            },
-            // Common chunk for shared code
-            common: {
-              filename: 'chunks/common.js',
-              minChunks: 2,
-              priority: 5,
-              reuseExistingChunk: true,
-              enforce: true,
-            },
-          },
-        },
-      }
-    }
-    return config
-  },
 }
 
 export default nextConfig
