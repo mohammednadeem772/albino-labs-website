@@ -7,42 +7,54 @@ const TEAM_MEMBERS = [
   {
     name: 'Arjun Sharma',
     role: 'Founder & CEO',
-    image: '👨‍💼',
+    image: '/images/team/arjun-sharma.jpg',
+    initials: 'AS',
+    color: 'from-blue-100 to-blue-50',
     bio: 'Healthcare tech entrepreneur with 10+ years in digital health. Passionate about making healthcare accessible.',
     social: { linkedin: '#', twitter: '#', email: 'arjun@albinolabs.com' }
   },
   {
     name: 'Priya Patel',
     role: 'CTO & Co-Founder',
-    image: '👩‍💻',
+    image: '/images/team/priya-patel.jpg',
+    initials: 'PP',
+    color: 'from-purple-100 to-purple-50',
     bio: 'Full-stack engineer leading our technical vision. Expert in scalable healthcare systems.',
     social: { linkedin: '#', twitter: '#', email: 'priya@albinolabs.com' }
   },
   {
     name: 'Dr. Rahul Mehta',
     role: 'Chief Medical Officer',
-    image: '👨‍⚕️',
+    image: '/images/team/rahul-mehta.jpg',
+    initials: 'RM',
+    color: 'from-red-100 to-red-50',
     bio: 'Practicing physician with expertise in clinical workflows. Ensures our products serve real clinical needs.',
     social: { linkedin: '#', twitter: '#', email: 'rahul@albinolabs.com' }
   },
   {
     name: 'Kavya Singh',
     role: 'VP Product',
-    image: '👩‍🔬',
+    image: '/images/team/kavya-singh.jpg',
+    initials: 'KS',
+    color: 'from-pink-100 to-pink-50',
     bio: 'Product strategist focused on user experience and innovation. Drives our product roadmap.',
     social: { linkedin: '#', twitter: '#', email: 'kavya@albinolabs.com' }
   },
   {
     name: 'Aditya Kumar',
     role: 'Head of Operations',
-    image: '👨‍💼',
+    image: '/images/team/aditya-kumar.jpg',
+    initials: 'AK',
+    color: 'from-amber-100 to-amber-50',
     bio: 'Operations expert scaling AlbinoLabs across India. Focused on customer success and growth.',
     social: { linkedin: '#', twitter: '#', email: 'aditya@albinolabs.com' }
   },
   {
     name: 'Sneha Desai',
     role: 'Head of Design',
-    image: '👩‍🎨',
+    image: '/images/team/sneha-desai.jpg',
+    initials: 'SD',
+    color: 'from-green-100 to-green-50',
     bio: 'UX/UI designer crafting intuitive healthcare interfaces. Focused on simplifying complexity.',
     social: { linkedin: '#', twitter: '#', email: 'sneha@albinolabs.com' }
   }
@@ -111,9 +123,23 @@ export default function TeamSection() {
             >
               <div className="bg-white rounded-xl sm:rounded-2xl overflow-hidden border border-[#E5E7EB] hover:border-[#16A34A]/30 shadow-md hover:shadow-xl transition-all h-full flex flex-col">
                 {/* Image section */}
-                <div className="relative h-48 sm:h-56 bg-gradient-to-br from-[#ECFDF5] to-[#D1FAE5] flex items-center justify-center overflow-hidden group-hover:from-[#D1FAE5] group-hover:to-[#A7F3D0] transition-all duration-300">
-                  <div className="text-6xl sm:text-7xl md:text-8xl group-hover:scale-110 transition-transform duration-300">
-                    {member.image}
+                <div className={`relative h-48 sm:h-56 bg-gradient-to-br ${member.color} flex items-center justify-center overflow-hidden group-hover:shadow-lg transition-all duration-300`}>
+                  {/* Check if image exists, show it, otherwise show initials */}
+                  <picture>
+                    <img
+                      src={member.image}
+                      alt={member.name}
+                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                      onError={(e) => {
+                        // If image fails to load, hide it and show initials fallback
+                        (e.target as HTMLImageElement).style.display = 'none'
+                      }}
+                    />
+                  </picture>
+
+                  {/* Fallback: Show initials if image doesn't exist */}
+                  <div className="absolute inset-0 bg-gradient-to-br from-[#ECFDF5] to-[#D1FAE5] flex items-center justify-center" id={`fallback-${member.name}`}>
+                    <span className="text-5xl sm:text-6xl font-bold text-[#16A34A]">{member.initials}</span>
                   </div>
 
                   {/* Overlay with social */}
@@ -122,6 +148,7 @@ export default function TeamSection() {
                       href={member.social.linkedin}
                       whileHover={{ scale: 1.2, rotate: 12 }}
                       className="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-lg hover:text-[#16A34A] transition-colors"
+                      title="LinkedIn"
                     >
                       <Linkedin size={18} />
                     </motion.a>
@@ -129,6 +156,7 @@ export default function TeamSection() {
                       href={member.social.twitter}
                       whileHover={{ scale: 1.2, rotate: 12 }}
                       className="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-lg hover:text-[#16A34A] transition-colors"
+                      title="Twitter"
                     >
                       <Twitter size={18} />
                     </motion.a>
@@ -136,6 +164,7 @@ export default function TeamSection() {
                       href={`mailto:${member.social.email}`}
                       whileHover={{ scale: 1.2, rotate: 12 }}
                       className="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-lg hover:text-[#16A34A] transition-colors"
+                      title="Email"
                     >
                       <Mail size={18} />
                     </motion.a>

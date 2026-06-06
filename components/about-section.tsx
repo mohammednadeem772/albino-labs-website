@@ -84,11 +84,39 @@ export default function AboutSection() {
           >
             <div className="relative rounded-2xl lg:rounded-3xl overflow-hidden shadow-2xl border border-[#E5E7EB]">
               <div className="aspect-square bg-gradient-to-br from-[#ECFDF5] to-[#D1FAE5] p-8 sm:p-12 flex items-center justify-center">
-                <div className="text-center">
-                  <div className="text-6xl sm:text-7xl mb-4">🏥</div>
-                  <p className="text-lg sm:text-xl font-bold text-[#111827]">Transforming Healthcare</p>
-                  <p className="text-sm text-[#6B7280] mt-2">With every clinic, every patient interaction</p>
-                </div>
+                <picture>
+                  <img
+                    src="/images/about/transforming-healthcare.jpg"
+                    alt="Transforming Healthcare"
+                    className="w-full h-full object-cover rounded-lg"
+                    onError={(e) => {
+                      // If image fails, show icon instead
+                      (e.target as HTMLImageElement).style.display = 'none'
+                      const parent = (e.target as HTMLImageElement).parentElement
+                      if (parent) {
+                        parent.innerHTML = `
+                          <div class="text-center flex flex-col items-center justify-center h-full">
+                            <svg class="w-20 h-20 sm:w-24 sm:h-24 text-[#16A34A] mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                            </svg>
+                            <p class="text-lg sm:text-xl font-bold text-[#111827]">Transforming Healthcare</p>
+                            <p class="text-sm text-[#6B7280] mt-2">With every clinic, every patient interaction</p>
+                          </div>
+                        `
+                      }
+                    }}
+                  />
+                </picture>
+                {/* Fallback content */}
+                <noscript>
+                  <div className="text-center">
+                    <svg className="w-20 h-20 sm:w-24 sm:h-24 text-[#16A34A] mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                    </svg>
+                    <p className="text-lg sm:text-xl font-bold text-[#111827]">Transforming Healthcare</p>
+                    <p className="text-sm text-[#6B7280] mt-2">With every clinic, every patient interaction</p>
+                  </div>
+                </noscript>
               </div>
             </div>
           </motion.div>

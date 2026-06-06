@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { UserPlus, Calendar, Thermometer, Stethoscope, Pill, Package, CheckCircle2, ArrowRight } from 'lucide-react'
+import { UserPlus, Calendar, Thermometer, Stethoscope, Pill, Package, CheckCircle2, ArrowRight, Zap, Clock, Star } from 'lucide-react'
 
 const JOURNEY_STEPS = [
   {
@@ -105,7 +105,10 @@ export default function PatientJourneySection() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="inline-block mb-4 sm:mb-6"
           >
-            <span className="text-xs sm:text-sm font-semibold text-[#16A34A] uppercase tracking-wider px-3 py-1.5 bg-[#ECFDF5] rounded-full">✨ Complete Workflow</span>
+            <span className="text-xs sm:text-sm font-semibold text-[#16A34A] uppercase tracking-wider px-3 py-1.5 bg-[#ECFDF5] rounded-full inline-flex items-center gap-2">
+              <CheckCircle2 size={16} />
+              Complete Workflow
+            </span>
           </motion.div>
           <h2 className="heading-section mb-4 sm:mb-6">
             Seamless Patient <span className="bg-gradient-to-r from-[#16A34A] to-[#10B981] bg-clip-text text-transparent">Journey</span>
@@ -235,22 +238,27 @@ export default function PatientJourneySection() {
           className="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8 mb-12 sm:mb-16"
         >
           {[
-            { label: '7-Step Workflow', value: 'Optimized', icon: '⚡' },
-            { label: 'Average Time', value: '< 15 mins', icon: '⏱️' },
-            { label: 'Patient Satisfaction', value: '98%', icon: '⭐' }
-          ].map((stat, idx) => (
-            <motion.div
-              key={stat.label}
-              initial={{ opacity: 0, y: 10 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.3 + idx * 0.1 }}
-              className="text-center p-6 rounded-xl bg-gradient-to-br from-[#ECFDF5] to-[#D1FAE5] border border-[#A7F3D0]/50 shadow-sm"
-            >
-              <div className="text-3xl mb-2">{stat.icon}</div>
-              <div className="text-2xl sm:text-3xl font-bold text-[#16A34A] mb-1">{stat.value}</div>
-              <div className="text-sm text-[#6B7280]">{stat.label}</div>
-            </motion.div>
-          ))}
+            { label: '7-Step Workflow', value: 'Optimized', icon: Zap },
+            { label: 'Average Time', value: '< 15 mins', icon: Clock },
+            { label: 'Patient Satisfaction', value: '98%', icon: Star }
+          ].map((stat, idx) => {
+            const Icon = stat.icon
+            return (
+              <motion.div
+                key={stat.label}
+                initial={{ opacity: 0, y: 10 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: 0.3 + idx * 0.1 }}
+                className="text-center p-6 rounded-xl bg-gradient-to-br from-[#ECFDF5] to-[#D1FAE5] border border-[#A7F3D0]/50 shadow-sm"
+              >
+                <div className="flex justify-center mb-3">
+                  <Icon size={32} className="text-[#16A34A]" />
+                </div>
+                <div className="text-2xl sm:text-3xl font-bold text-[#16A34A] mb-1">{stat.value}</div>
+                <div className="text-sm text-[#6B7280]">{stat.label}</div>
+              </motion.div>
+            )
+          })}
         </motion.div>
 
         {/* Bottom CTA */}

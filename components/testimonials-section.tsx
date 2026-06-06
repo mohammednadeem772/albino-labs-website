@@ -8,7 +8,9 @@ const TESTIMONIALS = [
     name: 'Dr. Rajesh Kumar',
     clinic: 'Kumar Clinic, Bangalore',
     role: 'Founder & Chief Physician',
-    image: '👨‍⚕️',
+    image: '/images/testimonials/rajesh-kumar.jpg',
+    initials: 'RK',
+    color: 'from-blue-100 to-blue-50',
     content: 'AlbinoLabs cut our paperwork by 70%. We now see 30% more patients daily without hiring additional staff. The EMR integration is seamless.',
     metric: '70% less paperwork',
     rating: 5
@@ -17,7 +19,9 @@ const TESTIMONIALS = [
     name: 'Priya Sharma',
     clinic: 'Sharma Healthcare Network',
     role: 'Operations Manager',
-    image: '👩‍💼',
+    image: '/images/testimonials/priya-sharma.jpg',
+    initials: 'PS',
+    color: 'from-purple-100 to-purple-50',
     content: 'Managing 5 clinics used to be chaos. Now everything is centralized. Patient scheduling, pharmacy inventory, billing — all in one place. It\'s transformed how we operate.',
     metric: '5 clinics unified',
     rating: 5
@@ -26,7 +30,9 @@ const TESTIMONIALS = [
     name: 'Dr. Anil Patel',
     clinic: 'Patel Multispecialty Hospital',
     role: 'Head of Clinical Operations',
-    image: '👨‍⚕️',
+    image: '/images/testimonials/anil-patel.jpg',
+    initials: 'AP',
+    color: 'from-red-100 to-red-50',
     content: 'The real-time token queue system eliminated patient wait times. Patient satisfaction scores improved by 45%. That\'s the kind of impact we were looking for.',
     metric: '45% better satisfaction',
     rating: 5
@@ -35,7 +41,9 @@ const TESTIMONIALS = [
     name: 'Meera Singh',
     clinic: 'Singh Pharmacy + Clinic',
     role: 'Pharmacy Manager',
-    image: '👩‍⚕️',
+    image: '/images/testimonials/meera-singh.jpg',
+    initials: 'MS',
+    color: 'from-pink-100 to-pink-50',
     content: 'Pharmacy inventory management was our biggest headache. AlbinoLabs\' FEFO tracking and expiry alerts have saved us thousands in expired stock. Game changer.',
     metric: '₹50K+ saved annually',
     rating: 5
@@ -127,7 +135,22 @@ export default function TestimonialsSection() {
 
                 {/* Author & Metric */}
                 <div className="flex items-start gap-4">
-                  <div className="text-4xl flex-shrink-0">{testimonial.image}</div>
+                  {/* Profile image/avatar */}
+                  <div className={`w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br ${testimonial.color} flex items-center justify-center flex-shrink-0 overflow-hidden`}>
+                    <picture>
+                      <img
+                        src={testimonial.image}
+                        alt={testimonial.name}
+                        className="w-full h-full object-cover"
+                        onError={(e) => {
+                          // If image fails, show initials
+                          (e.target as HTMLImageElement).style.display = 'none'
+                        }}
+                      />
+                    </picture>
+                    {/* Fallback initials */}
+                    <span className="text-lg sm:text-xl font-bold text-[#16A34A]">{testimonial.initials}</span>
+                  </div>
                   <div className="flex-1 min-w-0">
                     <h4 className="font-bold text-[#111827] text-sm sm:text-base">{testimonial.name}</h4>
                     <p className="text-xs sm:text-sm text-[#16A34A] font-semibold mb-1">{testimonial.role}</p>

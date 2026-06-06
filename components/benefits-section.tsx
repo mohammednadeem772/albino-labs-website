@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion'
 import { BENEFITS } from '@/lib/constants'
-import { CheckCircle2, Zap, Shield, Headphones, Globe, BarChart3 } from 'lucide-react'
+import { CheckCircle2, Zap, Shield, Headphones, Globe, BarChart3, Users } from 'lucide-react'
 import { useModals } from '@/context/ModalContext'
 
 const BENEFIT_ICONS = [
@@ -133,23 +133,28 @@ export default function BenefitsSection() {
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-24 mb-16"
         >
           {[
-            { metric: '67%', label: 'Faster operations', icon: '⚡' },
-            { metric: '2M+', label: 'Patients managed', icon: '👥' },
-            { metric: '99.9%', label: 'Uptime SLA', icon: '🔒' },
-            { metric: '24/7', label: 'Expert support', icon: '🤝' }
-          ].map((item, idx) => (
-            <motion.div
-              key={item.label}
-              initial={{ opacity: 0, y: 10 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.5 + idx * 0.1 }}
-              className="text-center p-6 rounded-xl border border-[#E5E7EB] bg-white hover:bg-[#F9FAFB] transition-colors"
-            >
-              <div className="text-4xl mb-2">{item.icon}</div>
-              <div className="text-3xl font-bold text-[#16A34A] mb-1">{item.metric}</div>
-              <div className="text-sm text-[#6B7280]">{item.label}</div>
-            </motion.div>
-          ))}
+            { metric: '67%', label: 'Faster operations', icon: Zap },
+            { metric: '2M+', label: 'Patients managed', icon: Users },
+            { metric: '99.9%', label: 'Uptime SLA', icon: Shield },
+            { metric: '24/7', label: 'Expert support', icon: Headphones }
+          ].map((item, idx) => {
+            const Icon = item.icon
+            return (
+              <motion.div
+                key={item.label}
+                initial={{ opacity: 0, y: 10 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: 0.5 + idx * 0.1 }}
+                className="text-center p-6 rounded-xl border border-[#E5E7EB] bg-white hover:bg-[#F9FAFB] transition-colors"
+              >
+                <div className="flex justify-center mb-3">
+                  <Icon size={32} className="text-[#16A34A]" />
+                </div>
+                <div className="text-3xl font-bold text-[#16A34A] mb-1">{item.metric}</div>
+                <div className="text-sm text-[#6B7280]">{item.label}</div>
+              </motion.div>
+            )
+          })}
         </motion.div>
 
         {/* Bottom CTA */}
