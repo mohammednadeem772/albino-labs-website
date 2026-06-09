@@ -14,7 +14,7 @@ export default function FinalCTASection() {
   const { setIsBookDemoOpen } = useModals()
 
   return (
-    <section className="py-16 sm:py-24 md:py-32 bg-gradient-to-br from-[#16A34A] via-[#15803D] to-[#10B981] text-white overflow-hidden relative">
+    <section className="py-16 sm:py-24 md:py-32 bg-gradient-to-br from-primary via-primary-hover to-primary-end text-white overflow-hidden relative">
       {/* Background elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-10">
         <div className="absolute -top-40 right-0 w-96 h-96 bg-white rounded-full blur-3xl" />
@@ -69,7 +69,7 @@ export default function FinalCTASection() {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               onClick={() => setIsBookDemoOpen(true)}
-              className="px-8 sm:px-10 py-4 sm:py-5 bg-white text-[#16A34A] rounded-lg sm:rounded-xl font-bold hover:bg-gray-100 transition-all inline-flex items-center justify-center gap-2 group shadow-xl hover:shadow-2xl text-base sm:text-lg"
+              className="px-8 sm:px-10 py-4 sm:py-5 bg-white text-primary rounded-lg sm:rounded-xl font-bold hover:bg-gray-100 transition-all inline-flex items-center justify-center gap-2 group shadow-xl hover:shadow-2xl text-base sm:text-lg"
             >
               Start Free Trial
               <motion.span animate={{ x: [0, 4, 0] }} transition={{ duration: 1.5, repeat: Infinity }}>

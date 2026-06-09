@@ -31,7 +31,7 @@ export default function FAQSection() {
   const { setIsContactOpen, setIsBookDemoOpen } = useModals()
 
   return (
-    <section className="py-24 sm:py-32 bg-gradient-to-b from-white via-[#F8FAFC] to-white overflow-hidden">
+    <section className="py-24 sm:py-32 bg-gradient-to-b from-white via-surface-alt to-white overflow-hidden">
       <div className="container-max">
         {/* Header */}
         <motion.div
@@ -46,12 +46,12 @@ export default function FAQSection() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="inline-block mb-6"
           >
-            <span className="text-sm font-semibold text-[#16A34A] uppercase tracking-wider">Frequently Asked Questions</span>
+            <span className="text-sm font-semibold text-primary uppercase tracking-wider">Frequently Asked Questions</span>
           </motion.div>
           <h2 className="heading-section mb-6">
             Questions? We've Got Answers
           </h2>
-          <p className="body-lg max-w-3xl mx-auto text-[#6B7280]">
+          <p className="body-lg max-w-3xl mx-auto text-muted">
             Everything you need to know about implementing AlbinoLabs at your clinic
           </p>
         </motion.div>
@@ -79,13 +79,13 @@ export default function FAQSection() {
                   <div
                     className={`relative rounded-xl border transition-all duration-300 overflow-hidden ${
                       openIdx === idx
-                        ? 'border-[#16A34A]/50 bg-gradient-to-br from-[#ECFDF5] to-white shadow-lg'
-                        : 'border-[#E5E7EB] bg-white shadow-sm hover:shadow-md hover:border-[#16A34A]/30'
+                        ? 'border-primary/50 bg-gradient-to-br from-primary-light to-white shadow-lg'
+                        : 'border-border bg-white shadow-sm hover:shadow-md hover:border-primary/30'
                     }`}
                   >
                     {/* Animated background */}
                     <div
-                      className={`absolute inset-0 bg-gradient-to-r from-[#16A34A]/5 to-transparent opacity-0 transition-opacity duration-300 ${
+                      className={`absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent opacity-0 transition-opacity duration-300 ${
                         openIdx === idx ? 'opacity-100' : ''
                       }`}
                     />
@@ -100,7 +100,7 @@ export default function FAQSection() {
                           <HelpCircle
                             size={24}
                             className={`transition-colors ${
-                              openIdx === idx ? 'text-[#16A34A]' : 'text-[#9CA3AF]'
+                              openIdx === idx ? 'text-primary' : 'text-subtle'
                             }`}
                           />
                         </motion.div>
@@ -108,7 +108,7 @@ export default function FAQSection() {
                         {/* Question */}
                         <h3
                           className={`heading-card text-lg transition-colors ${
-                            openIdx === idx ? 'text-[#16A34A]' : 'text-[#111827]'
+                            openIdx === idx ? 'text-primary' : 'text-dark'
                           }`}
                         >
                           {faq.q}
@@ -124,7 +124,7 @@ export default function FAQSection() {
                         <Plus
                           size={24}
                           className={`transition-colors ${
-                            openIdx === idx ? 'text-[#16A34A]' : 'text-[#9CA3AF]'
+                            openIdx === idx ? 'text-primary' : 'text-subtle'
                           }`}
                         />
                       </motion.div>
@@ -146,7 +146,7 @@ export default function FAQSection() {
                         animate={{ opacity: 1 }}
                         exit={{ opacity: 0 }}
                         transition={{ duration: 0.3, delay: 0.1 }}
-                        className="px-6 sm:px-8 pb-6 sm:pb-8 text-[#6B7280] leading-relaxed font-light text-base sm:text-lg border-t border-[#E5E7EB] mt-0"
+                        className="px-6 sm:px-8 pb-6 sm:pb-8 text-muted leading-relaxed font-light text-base sm:text-lg border-t border-border mt-0"
                       >
                         {faq.a}
                       </motion.div>
@@ -165,9 +165,9 @@ export default function FAQSection() {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="mt-16 text-center"
         >
-          <div className="bg-gradient-to-r from-[#ECFDF5] to-[#D1FAE5] rounded-2xl p-8 sm:p-12 border border-[#D1FAE5]">
+          <div className="bg-gradient-to-r from-primary-light to-primary-lighter rounded-2xl p-8 sm:p-12 border border-primary-lighter">
             <h3 className="heading-subsection mb-4">Still have questions?</h3>
-            <p className="body-lg text-[#6B7280] mb-6">
+            <p className="body-lg text-muted mb-6">
               Our support team is here to help. Reach out to us anytime.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

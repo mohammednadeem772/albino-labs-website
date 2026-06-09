@@ -87,7 +87,7 @@ function CountUpNumber({ value, suffix, duration = 2 }: { value: number; suffix:
   }, [isVisible, value, duration])
 
   return (
-    <div ref={ref} className="text-5xl sm:text-6xl md:text-7xl font-bold text-[#16A34A] font-mono">
+    <div ref={ref} className="text-5xl sm:text-6xl md:text-7xl font-bold text-primary font-mono">
       {displayValue}
       <span className="text-3xl sm:text-4xl">{suffix}</span>
     </div>
@@ -99,7 +99,7 @@ export default function StatisticsSection() {
     <section className="py-20 sm:py-28 md:py-40 bg-white overflow-hidden relative">
       {/* Subtle background elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-1/2 right-0 w-96 h-96 bg-[#16A34A]/3 rounded-full blur-3xl opacity-50" />
+        <div className="absolute top-1/2 right-0 w-96 h-96 bg-primary/3 rounded-full blur-3xl opacity-50" />
       </div>
 
       <div className="container-max relative z-10">
@@ -113,7 +113,7 @@ export default function StatisticsSection() {
           <h2 className="heading-section mb-6 sm:mb-8 px-2">
             Trusted by Healthcare Leaders
           </h2>
-          <p className="body-lg max-w-3xl mx-auto px-4 text-[#6B7280]">
+          <p className="body-lg max-w-3xl mx-auto px-4 text-muted">
             The numbers behind our success. Growing daily with hospitals and clinics across India.
           </p>
         </motion.div>
@@ -136,14 +136,14 @@ export default function StatisticsSection() {
                   whileHover={{ scale: 1.1, rotate: 8 }}
                   transition={{ type: 'spring', stiffness: 300 }}
                 >
-                  <Icon size={40} className="text-[#16A34A]" />
+                  <Icon size={40} className="text-primary" />
                 </motion.div>
 
                 {/* Count */}
                 <CountUpNumber value={stat.value} suffix={stat.suffix} />
 
                 {/* Label */}
-                <p className="text-[#6B7280] font-semibold mt-4 text-base">
+                <p className="text-muted font-semibold mt-4 text-base">
                   {stat.label}
                 </p>
               </motion.div>
@@ -156,12 +156,12 @@ export default function StatisticsSection() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.4 }}
-          className="text-center max-w-2xl mx-auto bg-gradient-to-r from-[#ECFDF5] to-[#D1FAE5] rounded-2xl p-8 sm:p-12 border border-[#A7F3D0] shadow-md"
+          className="text-center max-w-2xl mx-auto bg-gradient-to-r from-primary-light to-primary-lighter rounded-2xl p-8 sm:p-12 border border-primary-muted shadow-md"
         >
-          <p className="text-[#111827] text-lg sm:text-xl font-semibold mb-2">
+          <p className="text-dark text-lg sm:text-xl font-semibold mb-2">
             Join the revolution in digital healthcare
           </p>
-          <p className="text-[#6B7280] font-light">
+          <p className="text-muted font-light">
             Thousands of healthcare professionals choose AlbinoLabs every month. See why leading clinics trust us.
           </p>
         </motion.div>

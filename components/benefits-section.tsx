@@ -38,7 +38,7 @@ export default function BenefitsSection() {
   const { setIsBookDemoOpen } = useModals()
 
   return (
-    <section className="py-24 sm:py-32 bg-gradient-to-b from-white via-[#FAFBFF] to-white overflow-hidden">
+    <section className="py-24 sm:py-32 bg-gradient-to-b from-white via-surface-alt to-white overflow-hidden">
       <div className="container-max">
         {/* Header */}
         <motion.div
@@ -53,12 +53,12 @@ export default function BenefitsSection() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="inline-block mb-6"
           >
-            <span className="text-sm font-semibold text-[#16A34A] uppercase tracking-wider">Why Choose AlbinoLabs</span>
+            <span className="text-sm font-semibold text-primary uppercase tracking-wider">Why Choose AlbinoLabs</span>
           </motion.div>
           <h2 className="heading-section mb-6">
             Measurable Impact. Real Results.
           </h2>
-          <p className="body-lg max-w-3xl mx-auto text-[#6B7280]">
+          <p className="body-lg max-w-3xl mx-auto text-muted">
             From reducing paperwork to improving patient outcomes, AlbinoLabs delivers healthcare-specific solutions that clinics actually need.
           </p>
         </motion.div>
@@ -74,12 +74,12 @@ export default function BenefitsSection() {
           {BENEFITS.map((benefit, idx) => {
             const Icon = BENEFIT_ICONS[idx] || CheckCircle2
             const colors = [
-              'from-[#ECFDF5] to-[#D1FAE5]',
-              'from-[#FEF3C7] to-[#FDE68A]',
-              'from-[#DBEAFE] to-[#BFDBFE]',
-              'from-[#FCE7F3] to-[#FBCFE8]',
-              'from-[#E8D5FF] to-[#DDD6FE]',
-              'from-[#E0FDF4] to-[#CCFBF1]'
+              'from-primary-light to-primary-lighter',
+              'from-amber-100 to-amber-200',
+              'from-blue-100 to-blue-200',
+              'from-pink-100 to-pink-200',
+              'from-purple-100 to-purple-200',
+              'from-teal-100 to-teal-200'
             ]
             const bgColor = colors[idx % colors.length]
 
@@ -93,28 +93,28 @@ export default function BenefitsSection() {
                 {/* Animated background */}
                 <div className={`absolute inset-0 bg-gradient-to-br ${bgColor} rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 -z-10`} />
 
-                <div className="relative bg-white rounded-2xl p-8 border border-[#E5E7EB] group-hover:border-[#16A34A]/20 shadow-sm group-hover:shadow-lg transition-all duration-300 h-full flex flex-col">
+                <div className="relative bg-white rounded-2xl p-8 border border-border group-hover:border-primary/20 shadow-sm group-hover:shadow-lg transition-all duration-300 h-full flex flex-col">
                   {/* Icon Container */}
                   <motion.div
                     className={`mb-6 h-14 w-14 flex items-center justify-center rounded-xl bg-gradient-to-br ${bgColor} group-hover:shadow-md transition-all`}
                     whileHover={{ scale: 1.1, rotate: 5 }}
                   >
-                    <Icon size={28} className="text-[#16A34A] group-hover:text-[#10B981] transition-colors" />
+                    <Icon size={28} className="text-primary group-hover:text-primary-end transition-colors" />
                   </motion.div>
 
                   {/* Content */}
-                  <h3 className="text-lg font-bold text-[#111827] mb-3 group-hover:text-[#16A34A] transition-colors">
+                  <h3 className="text-lg font-bold text-dark mb-3 group-hover:text-primary transition-colors">
                     {benefit.title}
                   </h3>
-                  <p className="text-[#6B7280] font-light leading-relaxed flex-grow">
+                  <p className="text-muted font-light leading-relaxed flex-grow">
                     {benefit.description}
                   </p>
 
                   {/* Bottom accent */}
-                  <div className="mt-6 pt-6 border-t border-[#E5E7EB] group-hover:border-[#16A34A]/20 transition-colors">
-                    <div className="flex items-center text-[#16A34A] text-sm font-semibold gap-2">
-                      <div className="w-5 h-5 rounded-full bg-[#ECFDF5] flex items-center justify-center">
-                        <div className="w-2 h-2 bg-[#16A34A] rounded-full" />
+                  <div className="mt-6 pt-6 border-t border-border group-hover:border-primary/20 transition-colors">
+                    <div className="flex items-center text-primary text-sm font-semibold gap-2">
+                      <div className="w-5 h-5 rounded-full bg-primary-light flex items-center justify-center">
+                        <div className="w-2 h-2 bg-primary rounded-full" />
                       </div>
                       <span>Trusted by top clinics</span>
                     </div>
@@ -145,13 +145,13 @@ export default function BenefitsSection() {
                 initial={{ opacity: 0, y: 10 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.5 + idx * 0.1 }}
-                className="text-center p-6 rounded-xl border border-[#E5E7EB] bg-white hover:bg-[#F9FAFB] transition-colors"
+                className="text-center p-6 rounded-xl border border-border bg-white hover:bg-surface transition-colors"
               >
                 <div className="flex justify-center mb-3">
-                  <Icon size={32} className="text-[#16A34A]" />
+                  <Icon size={32} className="text-primary" />
                 </div>
-                <div className="text-3xl font-bold text-[#16A34A] mb-1">{item.metric}</div>
-                <div className="text-sm text-[#6B7280]">{item.label}</div>
+                <div className="text-3xl font-bold text-primary mb-1">{item.metric}</div>
+                <div className="text-sm text-muted">{item.label}</div>
               </motion.div>
             )
           })}
@@ -164,7 +164,7 @@ export default function BenefitsSection() {
           transition={{ duration: 0.6, delay: 0.5 }}
           className="text-center"
         >
-          <p className="text-[#6B7280] text-lg mb-6">
+          <p className="text-muted text-lg mb-6">
             Ready to see how AlbinoLabs can transform your clinic?
           </p>
           <motion.button

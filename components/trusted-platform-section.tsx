@@ -32,7 +32,7 @@ export default function TrustedPlatformSection() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: idx * 0.08 }}
               whileHover={{ scale: 1.05 }}
-              className="card text-center flex items-center justify-center min-h-[140px] bg-gradient-to-br from-white to-[#F5F5F5] hover:shadow-lg transition-all"
+              className="card text-center flex items-center justify-center min-h-[140px] bg-gradient-to-br from-white to-surface-alt hover:shadow-lg transition-all"
             >
               <div className="flex flex-col items-center">
                 <motion.div
@@ -40,11 +40,11 @@ export default function TrustedPlatformSection() {
                   transition={{ duration: 2, repeat: Infinity, delay: idx * 0.1 }}
                   className="mb-3"
                 >
-                  <div className="w-8 h-8 bg-[#00A86B]/10 rounded-full flex items-center justify-center">
+                  <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center">
                     <AnimatedCheckmark />
                   </div>
                 </motion.div>
-                <p className="font-medium text-sm sm:text-base text-[#333333]">{badge}</p>
+                <p className="font-medium text-sm sm:text-base text-dark">{badge}</p>
               </div>
             </motion.div>
           ))}

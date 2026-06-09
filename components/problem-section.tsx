@@ -77,10 +77,10 @@ export default function ProblemSection() {
             <span className="text-sm font-semibold text-red-700">The Reality Today</span>
           </motion.div>
 
-          <h2 className="text-5xl sm:text-6xl font-bold text-[#111827] mb-6 leading-tight">
+          <h2 className="text-5xl sm:text-6xl font-bold text-dark mb-6 leading-tight">
             Clinics Face <span className="text-red-600">Real Challenges</span>
           </h2>
-          <p className="text-xl text-[#6B7280] font-light max-w-3xl mx-auto">
+          <p className="text-xl text-muted font-light max-w-3xl mx-auto">
             Healthcare providers waste time juggling disconnected systems, manual processes, and paper workflows. The result? Inefficiency, errors, and lost opportunities.
           </p>
         </motion.div>
@@ -114,10 +114,10 @@ export default function ProblemSection() {
                   </motion.div>
 
                   {/* Content */}
-                  <h3 className="text-2xl font-bold text-[#111827] mb-3 group-hover:text-red-600 transition-colors">
+                  <h3 className="text-2xl font-bold text-dark mb-3 group-hover:text-red-600 transition-colors">
                     {problem.title}
                   </h3>
-                  <p className="text-[#6B7280] leading-relaxed mb-6 font-light">
+                  <p className="text-muted leading-relaxed mb-6 font-light">
                     {problem.description}
                   </p>
 
@@ -143,7 +143,7 @@ export default function ProblemSection() {
             <Users size={24} className="text-red-600" />
             <span className="text-lg font-semibold text-red-700">Don't let inefficiency hold you back</span>
           </div>
-          <p className="text-[#6B7280] text-lg mb-6 max-w-2xl mx-auto">
+          <p className="text-muted text-lg mb-6 max-w-2xl mx-auto">
             AlbinoLabs solves all these challenges with a unified, modern platform built for clinics. See the difference today.
           </p>
           <motion.button

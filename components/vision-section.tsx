@@ -31,7 +31,7 @@ export default function VisionSection() {
     <section className="py-16 sm:py-24 md:py-32 bg-white overflow-hidden relative">
       {/* Animated background */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute -bottom-40 left-1/2 transform -translate-x-1/2 w-full h-96 bg-gradient-to-t from-[#ECFDF5] to-transparent blur-3xl opacity-40" />
+        <div className="absolute -bottom-40 left-1/2 transform -translate-x-1/2 w-full h-96 bg-gradient-to-t from-primary-light to-transparent blur-3xl opacity-40" />
       </div>
 
       <div className="container-max relative z-10">
@@ -42,11 +42,11 @@ export default function VisionSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12 sm:mb-16 md:mb-20"
         >
-          <span className="text-xs sm:text-sm font-semibold text-[#16A34A] uppercase tracking-wider px-3 py-1.5 bg-[#ECFDF5] rounded-full inline-block mb-4 sm:mb-6">Our Vision</span>
+          <span className="text-xs sm:text-sm font-semibold text-primary uppercase tracking-wider px-3 py-1.5 bg-primary-light rounded-full inline-block mb-4 sm:mb-6">Our Vision</span>
           <h2 className="heading-section mb-4 sm:mb-6">
-            The Future of <span className="bg-gradient-to-r from-[#16A34A] to-[#10B981] bg-clip-text text-transparent">Healthcare Technology</span>
+            The Future of <span className="bg-gradient-to-r from-primary to-primary-end bg-clip-text text-transparent">Healthcare Technology</span>
           </h2>
-          <p className="body-lg max-w-3xl mx-auto px-2 text-[#6B7280]">
+          <p className="body-lg max-w-3xl mx-auto px-2 text-muted">
             We envision a world where healthcare management is so intuitive and efficient that clinics can focus entirely on providing exceptional patient care.
           </p>
         </motion.div>
@@ -64,21 +64,21 @@ export default function VisionSection() {
                 whileHover={{ y: -8 }}
                 className="group relative"
               >
-                <div className="bg-gradient-to-br from-[#ECFDF5] to-[#D1FAE5] rounded-xl sm:rounded-2xl p-6 sm:p-8 border border-[#A7F3D0]/30 hover:border-[#16A34A]/50 shadow-md hover:shadow-xl transition-all h-full">
+                <div className="bg-gradient-to-br from-primary-light to-primary-lighter rounded-xl sm:rounded-2xl p-6 sm:p-8 border border-primary-muted/30 hover:border-primary/50 shadow-md hover:shadow-xl transition-all h-full">
                   {/* Top line accent */}
-                  <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#16A34A] to-[#10B981] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left rounded-t-2xl" />
+                  <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary to-primary-end transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left rounded-t-2xl" />
 
                   <motion.div
                     className="w-12 h-12 sm:w-14 sm:h-14 rounded-lg bg-white flex items-center justify-center mb-4 sm:mb-6 group-hover:shadow-lg transition-all"
                     whileHover={{ scale: 1.2, rotate: 12 }}
                   >
-                    <Icon size={24} className="sm:w-7 sm:h-7 text-[#16A34A]" />
+                    <Icon size={24} className="sm:w-7 sm:h-7 text-primary" />
                   </motion.div>
 
-                  <h3 className="text-lg sm:text-xl font-bold text-[#111827] mb-2 sm:mb-3 group-hover:text-[#16A34A] transition-colors">
+                  <h3 className="text-lg sm:text-xl font-bold text-dark mb-2 sm:mb-3 group-hover:text-primary transition-colors">
                     {point.title}
                   </h3>
-                  <p className="text-[#6B7280] text-sm sm:text-base leading-relaxed">
+                  <p className="text-muted text-sm sm:text-base leading-relaxed">
                     {point.description}
                   </p>
                 </div>
@@ -92,12 +92,12 @@ export default function VisionSection() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.4 }}
-          className="text-center bg-gradient-to-r from-[#ECFDF5] via-[#D1FAE5] to-[#ECFDF5] rounded-xl sm:rounded-2xl p-8 sm:p-12 border border-[#A7F3D0] shadow-lg"
+          className="text-center bg-gradient-to-r from-primary-light via-primary-lighter to-primary-light rounded-xl sm:rounded-2xl p-8 sm:p-12 border border-primary-muted shadow-lg"
         >
-          <h3 className="text-2xl sm:text-3xl font-bold text-[#111827] mb-3 sm:mb-4">
+          <h3 className="text-2xl sm:text-3xl font-bold text-dark mb-3 sm:mb-4">
             Join Us in Shaping Healthcare's Future
           </h3>
-          <p className="text-[#6B7280] mb-6 text-sm sm:text-base md:text-lg max-w-2xl mx-auto">
+          <p className="text-muted mb-6 text-sm sm:text-base md:text-lg max-w-2xl mx-auto">
             Be part of a mission to transform healthcare delivery through innovative technology and human-centered design.
           </p>
           <motion.button

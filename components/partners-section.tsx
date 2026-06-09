@@ -32,7 +32,7 @@ const CLINIC_TYPES = [
 
 export default function PartnersSection() {
   return (
-    <section className="py-16 sm:py-24 bg-white border-y border-[#E5E7EB] overflow-hidden">
+    <section className="py-16 sm:py-24 bg-white border-y border-border overflow-hidden">
       <div className="container-max">
         <motion.div
           initial={{ opacity: 0, y: 10 }}
@@ -40,9 +40,9 @@ export default function PartnersSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <p className="text-xs sm:text-sm font-semibold text-[#16A34A] uppercase tracking-wider mb-4">Designed For</p>
+          <p className="text-xs sm:text-sm font-semibold text-primary uppercase tracking-wider mb-4">Designed For</p>
           <h2 className="heading-section mb-6">Clinics of All Types</h2>
-          <p className="body-lg max-w-3xl mx-auto text-[#6B7280]">
+          <p className="body-lg max-w-3xl mx-auto text-muted">
             Whether you're a solo practitioner or running a multi-location network, AlbinoLabs scales to your clinic's needs
           </p>
         </motion.div>
@@ -60,15 +60,15 @@ export default function PartnersSection() {
                 whileHover={{ y: -8 }}
                 className="group"
               >
-                <div className={`bg-gradient-to-br ${type.color} rounded-2xl p-8 border border-[#E5E7EB] hover:border-[#16A34A]/30 shadow-md hover:shadow-xl transition-all h-full flex flex-col items-center justify-center text-center`}>
+                <div className={`bg-gradient-to-br ${type.color} rounded-2xl p-8 border border-border hover:border-primary/30 shadow-md hover:shadow-xl transition-all h-full flex flex-col items-center justify-center text-center`}>
                   <motion.div
                     className="mb-6 p-4 rounded-xl bg-white shadow-md group-hover:shadow-lg transition-all"
                     whileHover={{ scale: 1.15, rotate: 8 }}
                   >
-                    <Icon size={32} className="text-[#16A34A]" />
+                    <Icon size={32} className="text-primary" />
                   </motion.div>
                   <h3 className="heading-card mb-2">{type.name}</h3>
-                  <p className="text-sm text-[#6B7280]">{type.description}</p>
+                  <p className="text-sm text-muted">{type.description}</p>
                 </div>
               </motion.div>
             )
@@ -80,12 +80,12 @@ export default function PartnersSection() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.4 }}
-          className="text-center bg-gradient-to-r from-[#ECFDF5] to-[#D1FAE5] rounded-2xl p-8 sm:p-12 border border-[#A7F3D0] shadow-md"
+          className="text-center bg-gradient-to-r from-primary-light to-primary-lighter rounded-2xl p-8 sm:p-12 border border-primary-muted shadow-md"
         >
-          <p className="text-lg sm:text-xl font-semibold text-[#111827] mb-3">
+          <p className="text-lg sm:text-xl font-semibold text-dark mb-3">
             Your clinic, reimagined
           </p>
-          <p className="text-[#6B7280] mb-6 text-base">
+          <p className="text-muted mb-6 text-base">
             500+ clinics across India trust AlbinoLabs to run their operations
           </p>
           <motion.button

@@ -8,11 +8,24 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        primary: '#00A86B',
-        secondary: '#2ECC71',
-        accent: '#333333',
-        light: '#F5F5F5',
-        text: '#333333'
+        bg:              'var(--color-bg)',
+        surface:         'var(--color-surface)',
+        'surface-alt':   'var(--color-surface-alt)',
+        'surface-hover': 'var(--color-surface-hover)',
+        border:          'var(--color-border)',
+        text:            'var(--color-text)',
+        muted:           'var(--color-text-muted)',
+        subtle:          'var(--color-text-subtle)',
+        primary:         'var(--color-primary)',
+        'primary-hover': 'var(--color-primary-hover)',
+        'primary-end':   'var(--color-primary-end)',
+        'primary-light': 'var(--color-primary-light)',
+        'primary-lighter':'var(--color-primary-lighter)',
+        'primary-muted': 'var(--color-primary-muted)',
+        dark:            'var(--color-dark)',
+        'dark-surface':  'var(--color-dark-surface)',
+        'dark-footer':   'var(--color-dark-footer)',
+        star:            'var(--color-star)',
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],

@@ -8,7 +8,7 @@ export default function DemoVideoSection() {
   const { setIsVideoOpen, setIsBookDemoOpen } = useModals()
 
   return (
-    <section className="py-16 sm:py-24 md:py-32 bg-gradient-to-b from-[#F8FAFC] to-white overflow-hidden">
+    <section className="py-16 sm:py-24 md:py-32 bg-gradient-to-b from-surface-alt to-white overflow-hidden">
       <div className="container-max">
         {/* Header */}
         <motion.div
@@ -23,12 +23,12 @@ export default function DemoVideoSection() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="inline-block mb-4 sm:mb-6"
           >
-            <span className="text-xs sm:text-sm font-semibold text-[#16A34A] uppercase tracking-wider">Demo Video</span>
+            <span className="text-xs sm:text-sm font-semibold text-primary uppercase tracking-wider">Demo Video</span>
           </motion.div>
           <h2 className="heading-section mb-4 sm:mb-6">
             See AlbinoLabs In Action
           </h2>
-          <p className="body-lg max-w-3xl mx-auto px-2 text-[#6B7280]">
+          <p className="body-lg max-w-3xl mx-auto px-2 text-muted">
             A 2-minute overview showing how AlbinoLabs transforms clinic operations from chaos to clarity
           </p>
         </motion.div>
@@ -42,10 +42,10 @@ export default function DemoVideoSection() {
         >
           <div className="relative group cursor-pointer" onClick={() => setIsVideoOpen(true)}>
             {/* Glow effect */}
-            <div className="absolute -inset-4 bg-gradient-to-br from-[#16A34A]/20 to-[#10B981]/20 rounded-3xl blur-3xl group-hover:blur-2xl transition-all duration-300 opacity-0 group-hover:opacity-100" />
+            <div className="absolute -inset-4 bg-gradient-to-br from-primary/20 to-primary-end/20 rounded-3xl blur-3xl group-hover:blur-2xl transition-all duration-300 opacity-0 group-hover:opacity-100" />
 
             {/* Video card */}
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-[#E5E7EB] group-hover:border-[#16A34A]/30 transition-all bg-black">
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-border group-hover:border-primary/30 transition-all bg-black">
               <img
                 src="https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg?auto=compress&cs=tinysrgb&w=1200"
                 alt="Demo Video Thumbnail"
@@ -65,7 +65,7 @@ export default function DemoVideoSection() {
                 <motion.div
                   animate={{ scale: [1, 1.1, 1] }}
                   transition={{ duration: 2, repeat: Infinity }}
-                  className="w-24 h-24 bg-gradient-to-br from-[#16A34A] to-[#10B981] rounded-full flex items-center justify-center shadow-2xl group-hover:shadow-3xl group-hover:from-[#10B981] group-hover:to-[#059669] transition-all"
+                  className="w-24 h-24 bg-gradient-to-br from-primary to-primary-end rounded-full flex items-center justify-center shadow-2xl group-hover:shadow-3xl group-hover:from-primary-end group-hover:to-primary-end transition-all"
                 >
                   <Play size={48} className="text-white ml-2" fill="white" />
                 </motion.div>
@@ -73,7 +73,7 @@ export default function DemoVideoSection() {
 
               {/* Badge */}
               <div className="absolute top-6 right-6 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-full flex items-center gap-2">
-                <span className="text-sm font-semibold text-[#111827]">2:00</span>
+                <span className="text-sm font-semibold text-dark">2:00</span>
               </div>
             </div>
           </div>
@@ -100,11 +100,11 @@ export default function DemoVideoSection() {
                 transition={{ duration: 0.5, delay: 0.2 + idx * 0.1 }}
                 className="text-center"
               >
-                <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-[#ECFDF5] mb-3">
-                  <Icon size={24} className="text-[#16A34A]" />
+                <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-primary-light mb-3">
+                  <Icon size={24} className="text-primary" />
                 </div>
-                <div className="text-3xl font-bold text-[#111827] mb-1">{stat.value}</div>
-                <div className="text-[#6B7280] text-sm">{stat.label}</div>
+                <div className="text-3xl font-bold text-dark mb-1">{stat.value}</div>
+                <div className="text-muted text-sm">{stat.label}</div>
               </motion.div>
             )
           })}
@@ -115,10 +115,10 @@ export default function DemoVideoSection() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="text-center bg-gradient-to-r from-[#ECFDF5] to-[#D1FAE5] rounded-xl sm:rounded-2xl p-6 sm:p-8 md:p-12 border border-[#D1FAE5] shadow-md sm:shadow-lg"
+          className="text-center bg-gradient-to-r from-primary-light to-primary-lighter rounded-xl sm:rounded-2xl p-6 sm:p-8 md:p-12 border border-primary-lighter shadow-md sm:shadow-lg"
         >
-          <h3 className="text-xl sm:text-2xl font-bold text-[#111827] mb-3 sm:mb-4">Want a personalized walkthrough?</h3>
-          <p className="text-[#6B7280] mb-6 text-sm sm:text-base md:text-lg px-2">
+          <h3 className="text-xl sm:text-2xl font-bold text-dark mb-3 sm:mb-4">Want a personalized walkthrough?</h3>
+          <p className="text-muted mb-6 text-sm sm:text-base md:text-lg px-2">
             Schedule a live demo with our experts to see how AlbinoLabs works for your clinic
           </p>
           <motion.button

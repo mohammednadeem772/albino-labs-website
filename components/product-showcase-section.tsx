@@ -11,7 +11,7 @@ const SHOWCASES = [
     fullDescription: 'Manage your entire clinic workflow from a single dashboard. Real-time token queue tracking with color-coded priorities, instant doctor assignment, and automated reminders. See patient wait times, manage doctor availability, and optimize clinic flow.',
     image: '/screenshots/dashboard-appointment.png',
     icon: Clock,
-    color: 'from-[#FEF3C7] to-[#FDE68A]',
+    color: 'from-amber-100 to-amber-200',
     features: [
       'Real-time token queue',
       'Color-coded priorities',
@@ -27,7 +27,7 @@ const SHOWCASES = [
     fullDescription: 'Streamlined consultation workflow with structured EMR templates, vital sign integration, clinical suggestions, and instant PDF prescription generation. AI-powered suggestions, quick picks, and complete documentation in seconds.',
     image: '/screenshots/consultation-emr.png',
     icon: Zap,
-    color: 'from-[#FCE7F3] to-[#FBCFE8]',
+    color: 'from-pink-100 to-pink-200',
     features: [
       'Structured EMR templates',
       'Vital sign integration',
@@ -43,7 +43,7 @@ const SHOWCASES = [
     fullDescription: 'Complete pharmacy management with FEFO inventory tracking, batch management, automated GST billing, supplier integration, and stock alerts. Real-time inventory, expiry management, and automated ordering.',
     image: '/screenshots/pharmacy-operations.png',
     icon: Package,
-    color: 'from-[#E8D5FF] to-[#DDD6FE]',
+    color: 'from-purple-100 to-purple-200',
     features: [
       'FEFO inventory tracking',
       'Batch management',
@@ -59,7 +59,7 @@ const SHOWCASES = [
     fullDescription: 'Comprehensive patient profiles with complete medical history, document management, prescription tracking, and audit trail for compliance. Access complete patient journey with all consultations, vitals, and prescriptions in one place.',
     image: '/screenshots/patient-records.png',
     icon: Users,
-    color: 'from-[#DBEAFE] to-[#BFDBFE]',
+    color: 'from-blue-100 to-blue-200',
     features: [
       'Complete medical history',
       'Document management',
@@ -75,7 +75,7 @@ export default function ProductShowcaseSection() {
   const [selectedShowcase, setSelectedShowcase] = useState<typeof SHOWCASES[0] | null>(null)
 
   return (
-    <section className="py-24 sm:py-32 bg-gradient-to-b from-white via-[#FAFBFF] to-white overflow-hidden">
+    <section className="py-24 sm:py-32 bg-gradient-to-b from-white via-surface-alt to-white overflow-hidden">
       <div className="container-max">
         {/* Header */}
         <motion.div
@@ -90,12 +90,12 @@ export default function ProductShowcaseSection() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="inline-block mb-6"
           >
-            <span className="text-sm font-semibold text-[#16A34A] uppercase tracking-wider">Product Showcase</span>
+            <span className="text-sm font-semibold text-primary uppercase tracking-wider">Product Showcase</span>
           </motion.div>
           <h2 className="heading-section mb-6">
             Powerful Features In Action
           </h2>
-          <p className="body-lg max-w-3xl mx-auto text-[#6B7280]">
+          <p className="body-lg max-w-3xl mx-auto text-muted">
             See how AlbinoLabs brings every aspect of clinic management together seamlessly
           </p>
         </motion.div>
@@ -121,25 +121,25 @@ export default function ProductShowcaseSection() {
                   className={isReverse ? 'lg:order-2' : ''}
                 >
                   <div className={`inline-flex items-center gap-3 px-4 py-2 rounded-lg mb-6 bg-gradient-to-r ${showcase.color}`}>
-                    <Icon size={20} className="text-[#16A34A]" />
-                    <span className="text-sm font-semibold text-[#111827]">Feature</span>
+                    <Icon size={20} className="text-primary" />
+                    <span className="text-sm font-semibold text-dark">Feature</span>
                   </div>
 
                   <h3 className="heading-subsection mb-4">
                     {showcase.title}
                   </h3>
 
-                  <p className="body-lg text-[#6B7280] mb-6">
+                  <p className="body-lg text-muted mb-6">
                     {showcase.fullDescription}
                   </p>
 
                   <ul className="space-y-3 mb-8">
                     {showcase.features.map((feature, i) => (
                       <li key={i} className="flex items-start gap-3">
-                        <div className="w-5 h-5 rounded-full bg-[#ECFDF5] flex items-center justify-center flex-shrink-0 mt-0.5">
-                          <div className="w-2 h-2 bg-[#16A34A] rounded-full" />
+                        <div className="w-5 h-5 rounded-full bg-primary-light flex items-center justify-center flex-shrink-0 mt-0.5">
+                          <div className="w-2 h-2 bg-primary rounded-full" />
                         </div>
-                        <span className="text-[#6B7280]">{feature}</span>
+                        <span className="text-muted">{feature}</span>
                       </li>
                     ))}
                   </ul>
@@ -164,10 +164,10 @@ export default function ProductShowcaseSection() {
                 >
                   <div className="relative group">
                     {/* Glow effect */}
-                    <div className="absolute inset-0 bg-gradient-to-br from-[#16A34A]/20 to-[#10B981]/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-300" />
+                    <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-primary-end/20 rounded-3xl blur-2xl group-hover:blur-3xl transition-all duration-300" />
 
                     {/* Image card */}
-                    <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-[#E5E7EB] group-hover:border-[#16A34A]/30 transition-all bg-black">
+                    <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-border group-hover:border-primary/30 transition-all bg-black">
                       <picture>
                         <source srcSet={`${showcase.image}?w=1200&h=675&auto=format&q=80`} type="image/webp" />
                         <img
@@ -183,8 +183,8 @@ export default function ProductShowcaseSection() {
                       <noscript>
                         <div className={`w-full aspect-video bg-gradient-to-br ${showcase.color} flex items-center justify-center`}>
                           <div className="text-center">
-                            <Icon size={48} className="text-[#16A34A] mx-auto mb-4" />
-                            <p className="text-[#111827] font-semibold text-lg">{showcase.title}</p>
+                            <Icon size={48} className="text-primary mx-auto mb-4" />
+                            <p className="text-dark font-semibold text-lg">{showcase.title}</p>
                           </div>
                         </div>
                       </noscript>
@@ -236,19 +236,19 @@ export default function ProductShowcaseSection() {
               {/* Content */}
               <div className="p-8 sm:p-12">
                 <div className={`inline-flex items-center gap-3 px-4 py-2 rounded-lg mb-6 bg-gradient-to-r ${selectedShowcase.color}`}>
-                  {selectedShowcase && <selectedShowcase.icon size={20} className="text-[#16A34A]" />}
-                  <span className="text-sm font-semibold text-[#111827]">Feature</span>
+                  {selectedShowcase && <selectedShowcase.icon size={20} className="text-primary" />}
+                  <span className="text-sm font-semibold text-dark">Feature</span>
                 </div>
 
-                <h2 className="text-4xl font-bold text-[#111827] mb-4">{selectedShowcase.title}</h2>
+                <h2 className="text-4xl font-bold text-dark mb-4">{selectedShowcase.title}</h2>
 
-                <p className="text-lg text-[#6B7280] leading-relaxed mb-8">
+                <p className="text-lg text-muted leading-relaxed mb-8">
                   {selectedShowcase.fullDescription}
                 </p>
 
                 {/* Features list */}
                 <div className="mb-8">
-                  <h3 className="text-sm font-bold text-[#111827] uppercase tracking-wider mb-4">Key Capabilities</h3>
+                  <h3 className="text-sm font-bold text-dark uppercase tracking-wider mb-4">Key Capabilities</h3>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     {selectedShowcase.features.map((feature, i) => (
                       <motion.div
@@ -258,10 +258,10 @@ export default function ProductShowcaseSection() {
                         transition={{ delay: i * 0.1 }}
                         className="flex items-start gap-3"
                       >
-                        <div className="w-5 h-5 rounded-full bg-[#ECFDF5] flex items-center justify-center flex-shrink-0 mt-0.5">
-                          <div className="w-2 h-2 bg-[#16A34A] rounded-full" />
+                        <div className="w-5 h-5 rounded-full bg-primary-light flex items-center justify-center flex-shrink-0 mt-0.5">
+                          <div className="w-2 h-2 bg-primary rounded-full" />
                         </div>
-                        <span className="text-[#6B7280]">{feature}</span>
+                        <span className="text-muted">{feature}</span>
                       </motion.div>
                     ))}
                   </div>

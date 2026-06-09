@@ -222,11 +222,11 @@ export default function FeaturesSection() {
     : FEATURES.filter(f => f.category === selectedCategory)
 
   return (
-    <section className="py-20 sm:py-32 md:py-40 bg-gradient-to-b from-white via-[#F0FDF4] to-white overflow-hidden relative">
+    <section className="py-20 sm:py-32 md:py-40 bg-gradient-to-b from-white via-primary-light to-white overflow-hidden relative">
       {/* Background animated elements */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute -top-32 sm:-top-40 -right-32 sm:-right-40 w-72 h-72 sm:w-96 sm:h-96 bg-[#16A34A]/5 rounded-full blur-3xl" />
-        <div className="absolute -bottom-24 sm:-bottom-32 -left-24 sm:-left-32 w-64 h-64 sm:w-80 sm:h-80 bg-[#10B981]/5 rounded-full blur-3xl" />
+        <div className="absolute -top-32 sm:-top-40 -right-32 sm:-right-40 w-72 h-72 sm:w-96 sm:h-96 bg-primary/5 rounded-full blur-3xl" />
+        <div className="absolute -bottom-24 sm:-bottom-32 -left-24 sm:-left-32 w-64 h-64 sm:w-80 sm:h-80 bg-primary-end/5 rounded-full blur-3xl" />
       </div>
 
       <div className="container-max relative z-10">
@@ -241,16 +241,16 @@ export default function FeaturesSection() {
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-full bg-gradient-to-r from-[#ECFDF5] to-[#D1FAE5] border border-[#A7F3D0] mb-6 shadow-sm"
+            className="inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-full bg-gradient-to-r from-primary-light to-primary-lighter border border-primary-muted mb-6 shadow-sm"
           >
-            <Sparkles size={16} className="text-[#16A34A]" />
-            <span className="text-xs sm:text-sm font-semibold text-[#16A34A]">12 Powerful Modules</span>
+            <Sparkles size={16} className="text-primary" />
+            <span className="text-xs sm:text-sm font-semibold text-primary">12 Powerful Modules</span>
           </motion.div>
 
           <h2 className="heading-section mb-4 sm:mb-6">
             Everything You Need
           </h2>
-          <p className="body-lg max-w-3xl mx-auto px-2 text-[#6B7280]">
+          <p className="body-lg max-w-3xl mx-auto px-2 text-muted">
             Complete clinic management from patient intake to billing. All integrated. All seamless. Enterprise-grade security.
           </p>
         </motion.div>
@@ -270,8 +270,8 @@ export default function FeaturesSection() {
               onClick={() => setSelectedCategory(category)}
               className={`px-4 sm:px-6 py-2 sm:py-2.5 rounded-full font-semibold text-xs sm:text-sm transition-all duration-300 shadow-sm ${
                 selectedCategory === category
-                  ? 'bg-[#16A34A] text-white shadow-lg shadow-[#16A34A]/30'
-                  : 'bg-white text-[#6B7280] border border-[#E5E7EB] hover:border-[#16A34A]/30 hover:text-[#111827] hover:shadow-md'
+                  ? 'bg-primary text-white shadow-lg shadow-primary/30'
+                  : 'bg-white text-muted border border-border hover:border-primary/30 hover:text-dark hover:shadow-md'
               }`}
             >
               {category}
@@ -302,13 +302,13 @@ export default function FeaturesSection() {
                   <div className={`absolute inset-0 bg-gradient-to-br ${feature.color} rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10`} />
 
                   {/* Card */}
-                  <div className="relative h-full bg-white rounded-xl sm:rounded-2xl p-5 sm:p-6 md:p-8 border border-[#E5E7EB] group-hover:border-[#16A34A]/40 shadow-md sm:shadow-lg group-hover:shadow-xl sm:group-hover:shadow-2xl transition-all duration-300 flex flex-col overflow-hidden">
+                  <div className="relative h-full bg-white rounded-xl sm:rounded-2xl p-5 sm:p-6 md:p-8 border border-border group-hover:border-primary/40 shadow-md sm:shadow-lg group-hover:shadow-xl sm:group-hover:shadow-2xl transition-all duration-300 flex flex-col overflow-hidden">
                     {/* Top accent line */}
-                    <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#16A34A] to-[#10B981] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
+                    <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary to-primary-end transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
 
                     {/* Category badge */}
                     <motion.div className="inline-block mb-4 w-fit">
-                      <span className="px-3 py-1 rounded-full bg-gradient-to-r from-[#ECFDF5] to-[#D1FAE5] text-xs font-bold text-[#16A34A] uppercase tracking-wider">
+                      <span className="px-3 py-1 rounded-full bg-gradient-to-r from-primary-light to-primary-lighter text-xs font-bold text-primary uppercase tracking-wider">
                         {feature.category}
                       </span>
                     </motion.div>
@@ -318,22 +318,22 @@ export default function FeaturesSection() {
                       className={`mb-6 h-20 w-20 flex items-center justify-center rounded-2xl bg-gradient-to-br ${feature.color} group-hover:shadow-lg transition-all duration-300`}
                       whileHover={{ scale: 1.2, rotate: 12 }}
                     >
-                      <Icon size={40} className="text-[#16A34A] group-hover:text-[#10B981] transition-colors" />
+                      <Icon size={40} className="text-primary group-hover:text-primary-end transition-colors" />
                     </motion.div>
 
                     {/* Title and Description */}
-                    <h3 className="heading-card mb-2 group-hover:text-[#16A34A] transition-colors">
+                    <h3 className="heading-card mb-2 group-hover:text-primary transition-colors">
                       {feature.title}
                     </h3>
-                    <p className="body-base text-[#6B7280] flex-grow mb-6">
+                    <p className="body-base text-muted flex-grow mb-6">
                       {feature.description}
                     </p>
 
                     {/* Benefits preview */}
-                    <div className="space-y-2 mb-6 pb-6 border-b border-[#E5E7EB] group-hover:border-[#16A34A]/20 transition-colors">
+                    <div className="space-y-2 mb-6 pb-6 border-b border-border group-hover:border-primary/20 transition-colors">
                       {feature.benefits.slice(0, 2).map((benefit, i) => (
-                        <div key={i} className="flex items-center gap-2 text-sm text-[#6B7280]">
-                          <div className="w-1.5 h-1.5 rounded-full bg-[#16A34A]" />
+                        <div key={i} className="flex items-center gap-2 text-sm text-muted">
+                          <div className="w-1.5 h-1.5 rounded-full bg-primary" />
                           <span>{benefit}</span>
                         </div>
                       ))}
@@ -341,7 +341,7 @@ export default function FeaturesSection() {
 
                     {/* CTA */}
                     <motion.div
-                      className="flex items-center text-[#16A34A] text-sm font-bold gap-2 group-hover:gap-3 transition-all opacity-0 group-hover:opacity-100"
+                      className="flex items-center text-primary text-sm font-bold gap-2 group-hover:gap-3 transition-all opacity-0 group-hover:opacity-100"
                       initial={{ opacity: 0, x: -10 }}
                       whileHover={{ x: 4 }}
                     >
@@ -367,7 +367,7 @@ export default function FeaturesSection() {
             animate={{ opacity: 1 }}
             className="text-center py-12"
           >
-            <p className="text-[#6B7280] text-lg">No features in this category yet</p>
+            <p className="text-muted text-lg">No features in this category yet</p>
           </motion.div>
         )}
       </div>
@@ -392,37 +392,37 @@ export default function FeaturesSection() {
             >
               {/* Header with gradient */}
               <div className={`bg-gradient-to-br ${selectedFeature.color} p-8 sm:p-12 relative overflow-hidden`}>
-                <div className="absolute inset-0 bg-gradient-to-br from-[#16A34A]/10 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent" />
 
                 <button
                   onClick={() => setSelectedFeature(null)}
                   className="absolute top-6 right-6 p-2 hover:bg-white/20 rounded-full transition-colors z-10"
                 >
-                  <X size={24} className="text-[#111827]" />
+                  <X size={24} className="text-dark" />
                 </button>
 
                 <div className="relative flex items-center gap-6">
                   <div className="w-20 h-20 bg-white rounded-2xl flex items-center justify-center shadow-lg">
-                    {selectedFeature && <selectedFeature.icon size={40} className="text-[#16A34A]" />}
+                    {selectedFeature && <selectedFeature.icon size={40} className="text-primary" />}
                   </div>
                   <div>
-                    <span className="inline-block px-3 py-1 rounded-full bg-white/30 text-xs font-bold text-[#111827] mb-2 uppercase tracking-wider">
+                    <span className="inline-block px-3 py-1 rounded-full bg-white/30 text-xs font-bold text-dark mb-2 uppercase tracking-wider">
                       {selectedFeature.category}
                     </span>
-                    <h2 className="text-4xl font-bold text-[#111827]">{selectedFeature.title}</h2>
+                    <h2 className="text-4xl font-bold text-dark">{selectedFeature.title}</h2>
                   </div>
                 </div>
               </div>
 
               {/* Content */}
               <div className="p-8 sm:p-12">
-                <p className="text-[#6B7280] leading-relaxed text-lg mb-8">
+                <p className="text-muted leading-relaxed text-lg mb-8">
                   {selectedFeature.details}
                 </p>
 
                 {/* Benefits grid */}
                 <div className="mb-8">
-                  <h3 className="text-sm font-bold text-[#111827] uppercase tracking-wider mb-4">Key Benefits</h3>
+                  <h3 className="text-sm font-bold text-dark uppercase tracking-wider mb-4">Key Benefits</h3>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     {selectedFeature.benefits.map((benefit, i) => (
                       <motion.div
@@ -432,10 +432,10 @@ export default function FeaturesSection() {
                         transition={{ delay: i * 0.1 }}
                         className="flex items-center gap-3"
                       >
-                        <div className="w-6 h-6 rounded-full bg-gradient-to-br from-[#ECFDF5] to-[#D1FAE5] flex items-center justify-center flex-shrink-0">
-                          <div className="w-2 h-2 bg-[#16A34A] rounded-full" />
+                        <div className="w-6 h-6 rounded-full bg-gradient-to-br from-primary-light to-primary-lighter flex items-center justify-center flex-shrink-0">
+                          <div className="w-2 h-2 bg-primary rounded-full" />
                         </div>
-                        <span className="text-[#6B7280] font-medium">{benefit}</span>
+                        <span className="text-muted font-medium">{benefit}</span>
                       </motion.div>
                     ))}
                   </div>

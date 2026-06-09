@@ -9,14 +9,14 @@ export default function HeroSection() {
   const { setIsBookDemoOpen, setIsVideoOpen } = useModals()
 
   return (
-    <section className="relative pt-16 pb-12 sm:pt-32 md:pt-40 sm:pb-24 md:pb-32 lg:pb-40 bg-gradient-to-br from-white via-white to-[#F0FDF4] overflow-hidden">
+    <section className="relative pt-16 pb-12 sm:pt-32 md:pt-40 sm:pb-24 md:pb-32 lg:pb-40 bg-gradient-to-br from-white via-white to-primary-light overflow-hidden">
       {/* Dotted surface background */}
       <DottedSurface />
 
       {/* Animated gradient background */}
       <div className="absolute inset-0 overflow-hidden" style={{ zIndex: 0 }}>
-        <div className="absolute top-10 sm:top-20 left-5 sm:left-10 w-48 h-48 sm:w-72 sm:h-72 bg-[#16A34A]/5 rounded-full blur-3xl" />
-        <div className="absolute bottom-5 sm:bottom-10 right-5 sm:right-10 w-56 h-56 sm:w-96 sm:h-96 bg-[#10B981]/5 rounded-full blur-3xl" />
+        <div className="absolute top-10 sm:top-20 left-5 sm:left-10 w-48 h-48 sm:w-72 sm:h-72 bg-primary/5 rounded-full blur-3xl" />
+        <div className="absolute bottom-5 sm:bottom-10 right-5 sm:right-10 w-56 h-56 sm:w-96 sm:h-96 bg-primary-end/5 rounded-full blur-3xl" />
       </div>
 
       <div className="container-max px-3 sm:px-4 md:px-6 lg:px-8 relative" style={{ zIndex: 10 }}>
@@ -32,10 +32,10 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1 }}
-              className="inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-full bg-[#ECFDF5] border border-[#D1FAE5] mb-6 sm:mb-8 shadow-sm"
+              className="inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-full bg-primary-light border border-primary-lighter mb-6 sm:mb-8 shadow-sm"
             >
-              <Sparkles size={16} className="text-[#16A34A]" />
-              <span className="text-xs sm:text-sm font-semibold text-[#16A34A]">Now used by 500+ clinics</span>
+              <Sparkles size={16} className="text-primary" />
+              <span className="text-xs sm:text-sm font-semibold text-primary">Now used by 500+ clinics</span>
             </motion.div>
 
             {/* Heading */}
@@ -45,7 +45,7 @@ export default function HeroSection() {
               transition={{ duration: 0.7, delay: 0.2 }}
               className="heading-hero mb-6 sm:mb-8"
             >
-              The Modern Healthcare <span className="bg-gradient-to-r from-[#16A34A] to-[#10B981] bg-clip-text text-transparent">Operating System</span>
+              The Modern Healthcare <span className="bg-gradient-to-r from-primary to-primary-end bg-clip-text text-transparent">Operating System</span>
             </motion.h1>
 
             {/* Subheading */}
@@ -53,7 +53,7 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.3 }}
-              className="body-lg mb-8 sm:mb-10 text-[#6B7280]"
+              className="body-lg mb-8 sm:mb-10 text-muted"
             >
               Appointments, EMR, Pharmacy, Inventory, Scheduling, and Patient Care — Unified in One Platform. All integrated. No more chaos.
             </motion.p>
@@ -99,23 +99,23 @@ export default function HeroSection() {
           >
             <div className="relative group">
               {/* Glow effect */}
-              <div className="absolute inset-0 bg-gradient-to-br from-[#16A34A]/20 to-[#10B981]/20 rounded-3xl blur-2xl group-hover:blur-xl transition-all duration-300" />
+              <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-primary-end/20 rounded-3xl blur-2xl group-hover:blur-xl transition-all duration-300" />
 
               {/* Video container - Placeholder for real demo video */}
-              <div className="relative rounded-2xl lg:rounded-3xl overflow-hidden shadow-2xl border border-[#E5E7EB] bg-black">
-                <div className="aspect-video w-full bg-gradient-to-br from-[#1F2937] to-[#111827] flex items-center justify-center">
+              <div className="relative rounded-2xl lg:rounded-3xl overflow-hidden shadow-2xl border border-border bg-black">
+                <div className="aspect-video w-full bg-gradient-to-br from-dark-surface to-dark flex items-center justify-center">
                   {/* Placeholder for demo video - Replace with real YouTube/Vimeo embed */}
                   <button
                     onClick={() => setIsVideoOpen(true)}
                     className="flex flex-col items-center gap-4 hover:scale-110 transition-transform duration-300"
                   >
-                    <div className="w-20 h-20 rounded-full bg-[#16A34A]/20 flex items-center justify-center group-hover:bg-[#16A34A]/30 transition-colors">
-                      <svg className="w-10 h-10 text-[#16A34A] fill-current" viewBox="0 0 24 24">
+                    <div className="w-20 h-20 rounded-full bg-primary/20 flex items-center justify-center group-hover:bg-primary/30 transition-colors">
+                      <svg className="w-10 h-10 text-primary fill-current" viewBox="0 0 24 24">
                         <path d="M8 5v14l11-7z" />
                       </svg>
                     </div>
                     <span className="text-white font-semibold text-lg">Watch Demo</span>
-                    <span className="text-[#9CA3AF] text-sm">AlbinoLabs Product Tour (2 min)</span>
+                    <span className="text-subtle text-sm">AlbinoLabs Product Tour (2 min)</span>
                   </button>
                   {/* TODO: Replace with real demo video URL when available */}
                   {/* Example: https://www.youtube.com/embed/YOUR_VIDEO_ID */}

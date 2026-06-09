@@ -18,18 +18,18 @@ import {
 import { CORE_MODULES } from '@/lib/constants'
 
 const ICON_MAP: Record<string, React.ReactNode> = {
-  Users: <Users size={24} className="text-[#00A86B]" />,
-  Calendar: <Calendar size={24} className="text-[#00A86B]" />,
-  FileText: <FileText size={24} className="text-[#00A86B]" />,
-  Activity: <Activity size={24} className="text-[#00A86B]" />,
-  AlertTriangle: <AlertTriangle size={24} className="text-[#00A86B]" />,
-  Package: <Package size={24} className="text-[#00A86B]" />,
-  Clock: <Clock size={24} className="text-[#00A86B]" />,
-  Shield: <Shield size={24} className="text-[#00A86B]" />,
-  Palette: <Palette size={24} className="text-[#00A86B]" />,
-  BarChart3: <BarChart3 size={24} className="text-[#00A86B]" />,
-  Globe: <Globe size={24} className="text-[#00A86B]" />,
-  Zap: <Zap size={24} className="text-[#00A86B]" />
+  Users: <Users size={24} className="text-primary" />,
+  Calendar: <Calendar size={24} className="text-primary" />,
+  FileText: <FileText size={24} className="text-primary" />,
+  Activity: <Activity size={24} className="text-primary" />,
+  AlertTriangle: <AlertTriangle size={24} className="text-primary" />,
+  Package: <Package size={24} className="text-primary" />,
+  Clock: <Clock size={24} className="text-primary" />,
+  Shield: <Shield size={24} className="text-primary" />,
+  Palette: <Palette size={24} className="text-primary" />,
+  BarChart3: <BarChart3 size={24} className="text-primary" />,
+  Globe: <Globe size={24} className="text-primary" />,
+  Zap: <Zap size={24} className="text-primary" />
 }
 
 export default function FeaturesBentoGrid() {
@@ -44,7 +44,7 @@ export default function FeaturesBentoGrid() {
           className="text-center mb-16"
         >
           <h2 className="heading-section mb-4">Everything You Need</h2>
-          <p className="text-[#666666] text-lg max-w-2xl mx-auto font-light">
+          <p className="text-muted text-lg max-w-2xl mx-auto font-light">
             Complete healthcare management in one unified platform
           </p>
         </motion.div>
@@ -62,13 +62,13 @@ export default function FeaturesBentoGrid() {
                 transition={{ duration: 0.6, delay: idx * 0.05 }}
                 className="card group hover:shadow-lg transition-all duration-300"
               >
-                <div className="mb-4 inline-flex items-center justify-center w-12 h-12 rounded-lg bg-[#00A86B]/10">
+                <div className="mb-4 inline-flex items-center justify-center w-12 h-12 rounded-lg bg-primary/10">
                   {icon}
                 </div>
-                <h3 className="heading-card mb-3 group-hover:text-[#00A86B] transition-colors">
+                <h3 className="heading-card mb-3 group-hover:text-primary transition-colors">
                   {module.title}
                 </h3>
-                <p className="text-[#666666] text-sm leading-relaxed font-light">
+                <p className="text-muted text-sm leading-relaxed font-light">
                   {module.description}
                 </p>
               </motion.div>

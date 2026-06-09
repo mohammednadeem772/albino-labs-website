@@ -19,10 +19,10 @@ export default function NavBar() {
   ]
 
   return (
-    <nav className="sticky top-0 z-50 bg-white border-b border-[#E5E7EB] backdrop-blur-sm bg-white/95 shadow-sm">
+    <nav className="sticky top-0 z-50 bg-white border-b border-border backdrop-blur-sm bg-white/95 shadow-sm">
       <div className="container-max flex items-center justify-between h-14 sm:h-16 md:h-20 gap-4">
         {/* Logo */}
-        <Link href="/" className="font-bold text-lg sm:text-xl text-[#16A34A] flex-shrink-0">
+        <Link href="/" className="font-bold text-lg sm:text-xl text-primary flex-shrink-0">
           AlbinoLabs
         </Link>
 
@@ -32,7 +32,7 @@ export default function NavBar() {
             <a
               key={item.href}
               href={item.href}
-              className="underline-hover text-[#111827] font-medium text-sm hover:text-[#16A34A] transition-colors"
+              className="underline-hover text-dark font-medium text-sm hover:text-primary transition-colors"
             >
               {item.label}
             </a>
@@ -48,14 +48,14 @@ export default function NavBar() {
 
         {/* Mobile menu button */}
         <button
-          className="md:hidden p-2 hover:bg-[#F3F4F6] rounded-lg transition-colors flex-shrink-0"
+          className="md:hidden p-2 hover:bg-surface-hover rounded-lg transition-colors flex-shrink-0"
           onClick={() => setMobileOpen(!mobileOpen)}
           aria-label="Toggle menu"
         >
           {mobileOpen ? (
-            <X size={24} className="text-[#111827]" />
+            <X size={24} className="text-dark" />
           ) : (
-            <Menu size={24} className="text-[#111827]" />
+            <Menu size={24} className="text-dark" />
           )}
         </button>
       </div>
@@ -68,14 +68,14 @@ export default function NavBar() {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3 }}
-            className="md:hidden bg-white border-t border-[#E5E7EB] shadow-md"
+            className="md:hidden bg-white border-t border-border shadow-md"
           >
             <div className="container-max py-4 sm:py-6 flex flex-col gap-4 sm:gap-6">
               {navItems.map((item) => (
                 <a
                   key={item.href}
                   href={item.href}
-                  className="text-[#111827] font-medium text-sm hover:text-[#16A34A] transition-colors py-2"
+                  className="text-dark font-medium text-sm hover:text-primary transition-colors py-2"
                   onClick={() => setMobileOpen(false)}
                 >
                   {item.label}

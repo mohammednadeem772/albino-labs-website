@@ -72,11 +72,11 @@ const itemVariants = {
 
 export default function TestimonialsSection() {
   return (
-    <section className="py-16 sm:py-24 md:py-32 bg-gradient-to-b from-white via-[#F9FAFB] to-white overflow-hidden relative">
+    <section className="py-16 sm:py-24 md:py-32 bg-gradient-to-b from-white via-surface to-white overflow-hidden relative">
       {/* Background elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute -top-40 right-0 w-96 h-96 bg-[#16A34A]/5 rounded-full blur-3xl" />
-        <div className="absolute -bottom-32 left-0 w-80 h-80 bg-[#10B981]/5 rounded-full blur-3xl" />
+        <div className="absolute -top-40 right-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
+        <div className="absolute -bottom-32 left-0 w-80 h-80 bg-primary-end/5 rounded-full blur-3xl" />
       </div>
 
       <div className="container-max relative z-10">
@@ -87,11 +87,11 @@ export default function TestimonialsSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12 sm:mb-16 md:mb-20"
         >
-          <span className="text-xs sm:text-sm font-semibold text-[#16A34A] uppercase tracking-wider px-3 py-1.5 bg-[#ECFDF5] rounded-full inline-block mb-4 sm:mb-6">Success Stories</span>
+          <span className="text-xs sm:text-sm font-semibold text-primary uppercase tracking-wider px-3 py-1.5 bg-primary-light rounded-full inline-block mb-4 sm:mb-6">Success Stories</span>
           <h2 className="heading-section mb-4 sm:mb-6">
             Loved by Healthcare Providers
           </h2>
-          <p className="body-lg max-w-3xl mx-auto px-2 text-[#6B7280]">
+          <p className="body-lg max-w-3xl mx-auto px-2 text-muted">
             Real results from real clinics. See how AlbinoLabs is transforming healthcare operations across India.
           </p>
         </motion.div>
@@ -111,27 +111,27 @@ export default function TestimonialsSection() {
               whileHover={{ y: -4, transition: { duration: 0.3 } }}
               className="group"
             >
-              <div className="relative h-full bg-white rounded-2xl p-6 sm:p-8 border border-[#E5E7EB] hover:border-[#16A34A]/30 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
+              <div className="relative h-full bg-white rounded-2xl p-6 sm:p-8 border border-border hover:border-primary/30 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
                 {/* Top accent bar */}
-                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#16A34A] to-[#10B981] rounded-t-2xl transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
+                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary to-primary-end rounded-t-2xl transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
 
                 {/* Quote Icon */}
                 <div className="mb-4 flex items-center gap-3">
-                  <Quote size={20} className="text-[#16A34A]/40" />
+                  <Quote size={20} className="text-primary/40" />
                   <div className="flex gap-1">
                     {[...Array(testimonial.rating)].map((_, i) => (
-                      <Star key={i} size={16} className="fill-[#FBBF24] text-[#FBBF24]" />
+                      <Star key={i} size={16} className="fill-star text-star" />
                     ))}
                   </div>
                 </div>
 
                 {/* Quote Text */}
-                <p className="text-[#6B7280] leading-relaxed mb-6 flex-grow italic">
+                <p className="text-muted leading-relaxed mb-6 flex-grow italic">
                   "{testimonial.content}"
                 </p>
 
                 {/* Divider */}
-                <div className="h-px bg-[#E5E7EB] mb-6 group-hover:bg-[#16A34A]/20 transition-colors" />
+                <div className="h-px bg-border mb-6 group-hover:bg-primary/20 transition-colors" />
 
                 {/* Author & Metric */}
                 <div className="flex items-start gap-4">
@@ -149,14 +149,14 @@ export default function TestimonialsSection() {
                       />
                     </picture>
                     {/* Fallback initials */}
-                    <span className="text-lg sm:text-xl font-bold text-[#16A34A]">{testimonial.initials}</span>
+                    <span className="text-lg sm:text-xl font-bold text-primary">{testimonial.initials}</span>
                   </div>
                   <div className="flex-1 min-w-0">
-                    <h4 className="font-bold text-[#111827] text-sm sm:text-base">{testimonial.name}</h4>
-                    <p className="text-xs sm:text-sm text-[#16A34A] font-semibold mb-1">{testimonial.role}</p>
-                    <p className="text-xs text-[#6B7280]">{testimonial.clinic}</p>
-                    <div className="mt-3 px-3 py-1.5 bg-[#ECFDF5] rounded-lg inline-block">
-                      <p className="text-xs font-bold text-[#16A34A]">{testimonial.metric}</p>
+                    <h4 className="font-bold text-dark text-sm sm:text-base">{testimonial.name}</h4>
+                    <p className="text-xs sm:text-sm text-primary font-semibold mb-1">{testimonial.role}</p>
+                    <p className="text-xs text-muted">{testimonial.clinic}</p>
+                    <div className="mt-3 px-3 py-1.5 bg-primary-light rounded-lg inline-block">
+                      <p className="text-xs font-bold text-primary">{testimonial.metric}</p>
                     </div>
                   </div>
                 </div>
@@ -183,10 +183,10 @@ export default function TestimonialsSection() {
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.5, delay: 0.5 + idx * 0.1 }}
-              className="text-center bg-gradient-to-br from-[#ECFDF5] to-[#D1FAE5] rounded-xl p-4 sm:p-6 border border-[#A7F3D0]"
+              className="text-center bg-gradient-to-br from-primary-light to-primary-lighter rounded-xl p-4 sm:p-6 border border-primary-muted"
             >
-              <div className="text-2xl sm:text-3xl font-bold text-[#16A34A] mb-1">{item.stat}</div>
-              <div className="text-xs sm:text-sm text-[#6B7280] font-medium">{item.label}</div>
+              <div className="text-2xl sm:text-3xl font-bold text-primary mb-1">{item.stat}</div>
+              <div className="text-xs sm:text-sm text-muted font-medium">{item.label}</div>
             </motion.div>
           ))}
         </motion.div>
@@ -196,12 +196,12 @@ export default function TestimonialsSection() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.5 }}
-          className="text-center bg-gradient-to-r from-[#ECFDF5] to-[#D1FAE5] rounded-2xl p-8 sm:p-12 border border-[#A7F3D0] shadow-md"
+          className="text-center bg-gradient-to-r from-primary-light to-primary-lighter rounded-2xl p-8 sm:p-12 border border-primary-muted shadow-md"
         >
           <h3 className="heading-subsection mb-3 sm:mb-4">
             Ready to Join Hundreds of Thriving Clinics?
           </h3>
-          <p className="body-lg max-w-2xl mx-auto px-2 text-[#6B7280] mb-6">
+          <p className="body-lg max-w-2xl mx-auto px-2 text-muted mb-6">
             Start your 30-day free trial today. No credit card required. See the AlbinoLabs difference.
           </p>
           <motion.button

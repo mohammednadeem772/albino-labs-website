@@ -67,11 +67,11 @@ export default function SecuritySection() {
   const { setIsBookDemoOpen } = useModals()
 
   return (
-    <section className="py-20 sm:py-28 md:py-40 bg-gradient-to-b from-[#F8FAFC] via-white to-[#F8FAFC] overflow-hidden relative">
+    <section className="py-20 sm:py-28 md:py-40 bg-gradient-to-b from-surface-alt via-white to-surface-alt overflow-hidden relative">
       {/* Background elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute -top-40 right-0 w-96 h-96 bg-[#16A34A]/3 rounded-full blur-3xl opacity-40" />
-        <div className="absolute -bottom-32 left-0 w-80 h-80 bg-[#10B981]/3 rounded-full blur-3xl opacity-40" />
+        <div className="absolute -top-40 right-0 w-96 h-96 bg-primary/3 rounded-full blur-3xl opacity-40" />
+        <div className="absolute -bottom-32 left-0 w-80 h-80 bg-primary-end/3 rounded-full blur-3xl opacity-40" />
       </div>
 
       <div className="container-max relative z-10">
@@ -86,16 +86,16 @@ export default function SecuritySection() {
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-[#ECFDF5] to-[#D1FAE5] border border-[#A7F3D0] mb-6 sm:mb-8 shadow-sm"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-primary-light to-primary-lighter border border-primary-muted mb-6 sm:mb-8 shadow-sm"
           >
-            <span className="text-xs sm:text-sm font-semibold text-[#16A34A] uppercase tracking-wider">Security & Compliance</span>
+            <span className="text-xs sm:text-sm font-semibold text-primary uppercase tracking-wider">Security & Compliance</span>
           </motion.div>
 
           <h2 className="heading-section mb-6 sm:mb-8 px-2">
-            Your Data is <span className="bg-gradient-to-r from-[#16A34A] to-[#10B981] bg-clip-text text-transparent">Always Protected</span>
+            Your Data is <span className="bg-gradient-to-r from-primary to-primary-end bg-clip-text text-transparent">Always Protected</span>
           </h2>
 
-          <p className="body-lg max-w-3xl mx-auto px-4 text-[#6B7280]">
+          <p className="body-lg max-w-3xl mx-auto px-4 text-muted">
             Enterprise-grade security with healthcare compliance. Medical records protected with industry-standard encryption and audit trails.
           </p>
         </motion.div>
@@ -117,32 +117,32 @@ export default function SecuritySection() {
                 whileHover={{ y: -8, transition: { duration: 0.3 } }}
                 className="group"
               >
-                <div className="relative h-full bg-white rounded-2xl p-8 border border-[#E5E7EB] hover:border-[#16A34A]/40 shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col">
+                <div className="relative h-full bg-white rounded-2xl p-8 border border-border hover:border-primary/40 shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col">
                   {/* Top accent line */}
-                  <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#16A34A] to-[#10B981] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
+                  <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary to-primary-end transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
 
                   {/* Icon container */}
                   <motion.div
-                    className="mb-6 inline-flex h-16 w-16 items-center justify-center rounded-xl bg-gradient-to-br from-[#ECFDF5] to-[#D1FAE5] shadow-md group-hover:shadow-lg transition-all duration-300"
+                    className="mb-6 inline-flex h-16 w-16 items-center justify-center rounded-xl bg-gradient-to-br from-primary-light to-primary-lighter shadow-md group-hover:shadow-lg transition-all duration-300"
                     whileHover={{ scale: 1.15, rotate: 8 }}
                   >
-                    <Icon size={32} className="text-[#16A34A] group-hover:text-[#10B981] transition-colors" />
+                    <Icon size={32} className="text-primary group-hover:text-primary-end transition-colors" />
                   </motion.div>
 
                   {/* Content */}
-                  <h3 className="heading-card mb-2 group-hover:text-[#16A34A] transition-colors">
+                  <h3 className="heading-card mb-2 group-hover:text-primary transition-colors">
                     {feature.title}
                   </h3>
-                  <p className="body-sm text-[#6B7280] mb-3">
+                  <p className="body-sm text-muted mb-3">
                     {feature.desc}
                   </p>
-                  <p className="text-[#9CA3AF] text-sm flex-grow pb-4 border-b border-[#E5E7EB] group-hover:border-[#16A34A]/20 transition-colors">
+                  <p className="text-subtle text-sm flex-grow pb-4 border-b border-border group-hover:border-primary/20 transition-colors">
                     {feature.details}
                   </p>
 
                   {/* Checkmark */}
                   <motion.div
-                    className="mt-4 flex items-center text-[#16A34A] text-sm font-semibold gap-2 opacity-0 group-hover:opacity-100 transition-opacity"
+                    className="mt-4 flex items-center text-primary text-sm font-semibold gap-2 opacity-0 group-hover:opacity-100 transition-opacity"
                     initial={{ opacity: 0 }}
                     whileHover={{ x: 4 }}
                   >
@@ -162,7 +162,7 @@ export default function SecuritySection() {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="text-center"
         >
-          <p className="text-[#6B7280] mb-6 text-base sm:text-lg">
+          <p className="text-muted mb-6 text-base sm:text-lg">
             Need compliance certification details? Let's discuss security requirements.
           </p>
           <motion.button

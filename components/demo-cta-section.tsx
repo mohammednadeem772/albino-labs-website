@@ -9,7 +9,7 @@ export default function DemoCTASection() {
 
   return (
     <>
-      <section className="py-24 sm:py-32 bg-gradient-to-b from-white via-[#F8FAFC] to-white">
+      <section className="py-24 sm:py-32 bg-gradient-to-b from-white via-surface-alt to-white">
         <div className="container-max">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -24,17 +24,17 @@ export default function DemoCTASection() {
               transition={{ duration: 0.6, delay: 0.1 }}
               className="inline-block mb-8 w-full text-center"
             >
-              <span className="text-sm font-semibold text-[#16A34A] uppercase tracking-wider">Live Demo</span>
+              <span className="text-sm font-semibold text-primary uppercase tracking-wider">Live Demo</span>
             </motion.div>
 
             <div className="text-center mb-12">
-              <h2 className="text-5xl sm:text-6xl font-bold text-[#111827] mb-6 leading-tight">
+              <h2 className="text-5xl sm:text-6xl font-bold text-dark mb-6 leading-tight">
                 See It In Action
               </h2>
-              <p className="text-xl text-[#6B7280] font-light max-w-2xl mx-auto mb-2">
+              <p className="text-xl text-muted font-light max-w-2xl mx-auto mb-2">
                 Watch how AlbinoLabs transforms healthcare operations with a live product demo
               </p>
-              <p className="text-lg text-[#16A34A] font-medium">
+              <p className="text-lg text-primary font-medium">
                 See real workflows from top clinics already using AlbinoLabs
               </p>
             </div>
@@ -74,7 +74,7 @@ export default function DemoCTASection() {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.3 }}
-              className="bg-white rounded-2xl p-8 sm:p-12 border border-[#E5E7EB] shadow-sm"
+              className="bg-white rounded-2xl p-8 sm:p-12 border border-border shadow-sm"
             >
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
                 {[
@@ -98,9 +98,9 @@ export default function DemoCTASection() {
                     transition={{ duration: 0.5, delay: 0.3 + idx * 0.1 }}
                     className="text-center"
                   >
-                    <div className="text-2xl font-bold text-[#16A34A] mb-2">✓</div>
-                    <h3 className="font-bold text-[#111827] mb-2">{item.title}</h3>
-                    <p className="text-sm text-[#6B7280] leading-relaxed">{item.description}</p>
+                    <div className="text-2xl font-bold text-primary mb-2">✓</div>
+                    <h3 className="font-bold text-dark mb-2">{item.title}</h3>
+                    <p className="text-sm text-muted leading-relaxed">{item.description}</p>
                   </motion.div>
                 ))}
               </div>
@@ -113,8 +113,8 @@ export default function DemoCTASection() {
               transition={{ duration: 0.6, delay: 0.4 }}
               className="text-center mt-12"
             >
-              <p className="text-[#6B7280] text-lg">
-                Used by <span className="font-bold text-[#111827]">500+ clinics</span> and trusted by healthcare providers across India
+              <p className="text-muted text-lg">
+                Used by <span className="font-bold text-dark">500+ clinics</span> and trusted by healthcare providers across India
               </p>
             </motion.div>
           </motion.div>

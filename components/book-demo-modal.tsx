@@ -138,7 +138,7 @@ export default function BookDemoModal({ isOpen, onClose }: BookDemoModalProps) {
             onClick={(e) => e.stopPropagation()}
           >
             {/* Header */}
-            <div className="bg-gradient-to-r from-[#16A34A] to-[#10B981] p-6 sm:p-8 relative">
+            <div className="bg-gradient-to-r from-primary to-primary-end p-6 sm:p-8 relative">
               <button
                 onClick={onClose}
                 className="absolute top-4 right-4 p-2 hover:bg-white/20 rounded-lg transition-colors"
@@ -160,12 +160,12 @@ export default function BookDemoModal({ isOpen, onClose }: BookDemoModalProps) {
                   <motion.div
                     animate={{ scale: [0.8, 1.1, 1] }}
                     transition={{ duration: 0.6 }}
-                    className="w-20 h-20 bg-gradient-to-br from-[#ECFDF5] to-[#D1FAE5] rounded-full flex items-center justify-center mb-6"
+                    className="w-20 h-20 bg-gradient-to-br from-primary-light to-primary-lighter rounded-full flex items-center justify-center mb-6"
                   >
-                    <Check size={40} className="text-[#16A34A]" />
+                    <Check size={40} className="text-primary" />
                   </motion.div>
-                  <h3 className="text-2xl font-bold text-[#111827] mb-2">Demo Booked Successfully!</h3>
-                  <p className="text-base text-[#6B7280] text-center">
+                  <h3 className="text-2xl font-bold text-dark mb-2">Demo Booked Successfully!</h3>
+                  <p className="text-base text-muted text-center">
                     Thank you for your interest. Our team will contact you within 2 hours to confirm your demo time.
                   </p>
                 </motion.div>
@@ -184,7 +184,7 @@ export default function BookDemoModal({ isOpen, onClose }: BookDemoModalProps) {
 
                   {/* First Name */}
                   <div>
-                    <label htmlFor="firstName" className="text-sm font-medium text-[#111827] mb-2">
+                    <label htmlFor="firstName" className="text-sm font-medium text-dark mb-2">
                       First Name *
                     </label>
                     <input
@@ -194,13 +194,13 @@ export default function BookDemoModal({ isOpen, onClose }: BookDemoModalProps) {
                       value={formData.firstName}
                       onChange={handleChange}
                       placeholder="John"
-                      className="w-full px-4 py-2.5 border border-[#E5E7EB] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#16A34A] transition-all"
+                      className="w-full px-4 py-2.5 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-all"
                     />
                   </div>
 
                   {/* Last Name */}
                   <div>
-                    <label htmlFor="lastName" className="text-sm font-medium text-[#111827] mb-2">
+                    <label htmlFor="lastName" className="text-sm font-medium text-dark mb-2">
                       Last Name *
                     </label>
                     <input
@@ -210,13 +210,13 @@ export default function BookDemoModal({ isOpen, onClose }: BookDemoModalProps) {
                       value={formData.lastName}
                       onChange={handleChange}
                       placeholder="Doe"
-                      className="w-full px-4 py-2.5 border border-[#E5E7EB] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#16A34A] transition-all"
+                      className="w-full px-4 py-2.5 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-all"
                     />
                   </div>
 
                   {/* Organization */}
                   <div>
-                    <label htmlFor="organization" className="text-sm font-medium text-[#111827] mb-2">
+                    <label htmlFor="organization" className="text-sm font-medium text-dark mb-2">
                       Organization
                     </label>
                     <input
@@ -226,14 +226,14 @@ export default function BookDemoModal({ isOpen, onClose }: BookDemoModalProps) {
                       value={formData.organization}
                       onChange={handleChange}
                       placeholder="Your Organization"
-                      className="w-full px-4 py-2.5 border border-[#E5E7EB] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#16A34A] transition-all"
+                      className="w-full px-4 py-2.5 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-all"
                     />
                   </div>
 
                   {/* Hospital/Clinic Name */}
                   <div>
-                    <label htmlFor="hospitalClinicName" className="flex items-center gap-2 text-sm font-medium text-[#111827] mb-2">
-                      <Building2 size={16} className="text-[#16A34A]" />
+                    <label htmlFor="hospitalClinicName" className="flex items-center gap-2 text-sm font-medium text-dark mb-2">
+                      <Building2 size={16} className="text-primary" />
                       Hospital/Clinic Name *
                     </label>
                     <input
@@ -243,14 +243,14 @@ export default function BookDemoModal({ isOpen, onClose }: BookDemoModalProps) {
                       value={formData.hospitalClinicName}
                       onChange={handleChange}
                       placeholder="City Medical Hospital"
-                      className="w-full px-4 py-2.5 border border-[#E5E7EB] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#16A34A] transition-all"
+                      className="w-full px-4 py-2.5 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-all"
                     />
                   </div>
 
                   {/* Business Email */}
                   <div>
-                    <label htmlFor="businessEmail" className="block text-sm font-medium text-[#111827] mb-2 flex items-center gap-2">
-                      <Mail size={16} className="text-[#16A34A]" />
+                    <label htmlFor="businessEmail" className="block text-sm font-medium text-dark mb-2 flex items-center gap-2">
+                      <Mail size={16} className="text-primary" />
                       Business Email *
                     </label>
                     <input
@@ -260,14 +260,14 @@ export default function BookDemoModal({ isOpen, onClose }: BookDemoModalProps) {
                       value={formData.businessEmail}
                       onChange={handleChange}
                       placeholder="john@hospital.com"
-                      className="w-full px-4 py-2.5 border border-[#E5E7EB] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#16A34A] transition-all"
+                      className="w-full px-4 py-2.5 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-all"
                     />
                   </div>
 
                   {/* Contact Number */}
                   <div>
-                    <label htmlFor="contactNumber" className="block text-sm font-medium text-[#111827] mb-2 flex items-center gap-2">
-                      <Phone size={16} className="text-[#16A34A]" />
+                    <label htmlFor="contactNumber" className="block text-sm font-medium text-dark mb-2 flex items-center gap-2">
+                      <Phone size={16} className="text-primary" />
                       Contact Number *
                     </label>
                     <input
@@ -277,22 +277,22 @@ export default function BookDemoModal({ isOpen, onClose }: BookDemoModalProps) {
                       value={formData.contactNumber}
                       onChange={handleChange}
                       placeholder="+91 98765 43210"
-                      className="w-full px-4 py-2.5 border border-[#E5E7EB] rounded-lg focus:outline-none focus:ring-2 focus:ring-[#16A34A] transition-all"
+                      className="w-full px-4 py-2.5 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-all"
                     />
                   </div>
 
                   {/* Data Protection Checkbox */}
-                  <div className="flex items-start gap-3 pt-2 p-4 bg-[#F0FDF4] rounded-lg border border-[#DCFCE7]">
+                  <div className="flex items-start gap-3 pt-2 p-4 bg-primary-light rounded-lg border border-primary-lighter">
                     <input
                       id="dataProtection"
                       type="checkbox"
                       name="dataProtection"
                       checked={formData.dataProtection}
                       onChange={handleChange}
-                      className="mt-1 w-4 h-4 accent-[#16A34A] cursor-pointer"
+                      className="mt-1 w-4 h-4 accent-primary cursor-pointer"
                     />
-                    <label htmlFor="dataProtection" className="text-sm text-[#6B7280] flex items-start gap-2">
-                      <Shield size={16} className="text-[#16A34A] flex-shrink-0 mt-0.5" />
+                    <label htmlFor="dataProtection" className="text-sm text-muted flex items-start gap-2">
+                      <Shield size={16} className="text-primary flex-shrink-0 mt-0.5" />
                       <span>I agree to the Data Protection & Privacy policy and consent to receive communications from AlbinoLabs *</span>
                     </label>
                   </div>
@@ -303,7 +303,7 @@ export default function BookDemoModal({ isOpen, onClose }: BookDemoModalProps) {
                     whileTap={{ scale: 0.98 }}
                     type="submit"
                     disabled={loading}
-                    className="w-full py-3 bg-gradient-to-r from-[#16A34A] to-[#10B981] text-white font-semibold rounded-lg hover:shadow-lg transition-all disabled:opacity-70 mt-6 inline-flex items-center justify-center gap-2"
+                    className="w-full py-3 bg-gradient-to-r from-primary to-primary-end text-white font-semibold rounded-lg hover:shadow-lg transition-all disabled:opacity-70 mt-6 inline-flex items-center justify-center gap-2"
                   >
                     {loading ? (
                       <>
@@ -315,7 +315,7 @@ export default function BookDemoModal({ isOpen, onClose }: BookDemoModalProps) {
                     )}
                   </motion.button>
 
-                  <p className="text-xs text-[#9CA3AF] text-center">
+                  <p className="text-xs text-subtle text-center">
                     We typically respond within 2 hours
                   </p>
                 </form>

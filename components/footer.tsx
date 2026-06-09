@@ -8,9 +8,9 @@ export default function Footer() {
   const { setIsContactOpen } = useModals()
 
   return (
-    <footer className="bg-[#111827] text-white">
+    <footer className="bg-dark text-white">
       {/* Main Footer */}
-      <div className="bg-gradient-to-b from-[#1F2937] to-[#111827]">
+      <div className="bg-gradient-to-b from-dark-surface to-dark">
         <div className="container-max py-16 sm:py-20">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -26,20 +26,20 @@ export default function Footer() {
               className="lg:col-span-1"
             >
               <div className="mb-6">
-                <h3 className="text-2xl font-bold text-[#16A34A] mb-2" style={{fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"}}>AlbinoLabs</h3>
+                <h3 className="text-2xl font-bold text-primary mb-2" style={{fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"}}>AlbinoLabs</h3>
                 <p className="text-sm text-gray-400">Modern Healthcare OS</p>
               </div>
               <div className="space-y-3 mb-6">
-                <div className="flex items-center gap-2 text-sm text-gray-400 hover:text-[#16A34A] transition-colors">
-                  <Mail size={16} className="text-[#16A34A]" />
+                <div className="flex items-center gap-2 text-sm text-gray-400 hover:text-primary transition-colors">
+                  <Mail size={16} className="text-primary" />
                   <a href="mailto:support@albinolabs.com">support@albinolabs.com</a>
                 </div>
-                <div className="flex items-center gap-2 text-sm text-gray-400 hover:text-[#16A34A] transition-colors">
-                  <Phone size={16} className="text-[#16A34A]" />
+                <div className="flex items-center gap-2 text-sm text-gray-400 hover:text-primary transition-colors">
+                  <Phone size={16} className="text-primary" />
                   <a href="tel:+919876543210">+91 98765 43210</a>
                 </div>
                 <div className="flex items-center gap-2 text-sm text-gray-400">
-                  <MapPin size={16} className="text-[#16A34A]" />
+                  <MapPin size={16} className="text-primary" />
                   <span>India</span>
                 </div>
               </div>
@@ -49,25 +49,25 @@ export default function Footer() {
                   whileHover={{ scale: 1.2, rotate: 10 }}
                   href="#"
                   aria-label="LinkedIn"
-                  className="w-10 h-10 rounded-lg bg-[#16A34A]/10 hover:bg-[#16A34A]/20 flex items-center justify-center transition-colors"
+                  className="w-10 h-10 rounded-lg bg-primary/10 hover:bg-primary/20 flex items-center justify-center transition-colors"
                 >
-                  <Linkedin size={18} className="text-[#16A34A]" />
+                  <Linkedin size={18} className="text-primary" />
                 </motion.a>
                 <motion.a
                   whileHover={{ scale: 1.2, rotate: 10 }}
                   href="#"
                   aria-label="Twitter"
-                  className="w-10 h-10 rounded-lg bg-[#16A34A]/10 hover:bg-[#16A34A]/20 flex items-center justify-center transition-colors"
+                  className="w-10 h-10 rounded-lg bg-primary/10 hover:bg-primary/20 flex items-center justify-center transition-colors"
                 >
-                  <Twitter size={18} className="text-[#16A34A]" />
+                  <Twitter size={18} className="text-primary" />
                 </motion.a>
                 <motion.a
                   whileHover={{ scale: 1.2, rotate: 10 }}
                   href="#"
                   aria-label="GitHub"
-                  className="w-10 h-10 rounded-lg bg-[#16A34A]/10 hover:bg-[#16A34A]/20 flex items-center justify-center transition-colors"
+                  className="w-10 h-10 rounded-lg bg-primary/10 hover:bg-primary/20 flex items-center justify-center transition-colors"
                 >
-                  <Github size={18} className="text-[#16A34A]" />
+                  <Github size={18} className="text-primary" />
                 </motion.a>
               </div>
             </motion.div>
@@ -80,10 +80,10 @@ export default function Footer() {
             >
               <h4 className="font-bold text-white mb-4" style={{fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif"}}>Product</h4>
               <ul className="space-y-3">
-                <li><a href="#features" className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">Features</a></li>
-                <li><a href="#pricing" className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">Pricing</a></li>
-                <li><a href="#" className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">Security</a></li>
-                <li><a href="#" className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">Roadmap</a></li>
+                <li><a href="#features" className="text-gray-400 hover:text-primary transition-colors text-sm">Features</a></li>
+                <li><a href="#pricing" className="text-gray-400 hover:text-primary transition-colors text-sm">Pricing</a></li>
+                <li><a href="#" className="text-gray-400 hover:text-primary transition-colors text-sm">Security</a></li>
+                <li><a href="#" className="text-gray-400 hover:text-primary transition-colors text-sm">Roadmap</a></li>
               </ul>
             </motion.div>
 
@@ -95,10 +95,10 @@ export default function Footer() {
             >
               <h4 className="font-bold text-white mb-4">Company</h4>
               <ul className="space-y-3">
-                <li><a href="#" className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">About Us</a></li>
-                <li><a href="#" className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">Blog</a></li>
-                <li><a href="#" className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">Careers</a></li>
-                <li><button onClick={() => setIsContactOpen(true)} className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">Contact</button></li>
+                <li><a href="#" className="text-gray-400 hover:text-primary transition-colors text-sm">About Us</a></li>
+                <li><a href="#" className="text-gray-400 hover:text-primary transition-colors text-sm">Blog</a></li>
+                <li><a href="#" className="text-gray-400 hover:text-primary transition-colors text-sm">Careers</a></li>
+                <li><button onClick={() => setIsContactOpen(true)} className="text-gray-400 hover:text-primary transition-colors text-sm">Contact</button></li>
               </ul>
             </motion.div>
 
@@ -110,10 +110,10 @@ export default function Footer() {
             >
               <h4 className="font-bold text-white mb-4">Legal</h4>
               <ul className="space-y-3">
-                <li><a href="#privacy" className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">Privacy Policy</a></li>
-                <li><a href="#terms" className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">Terms of Service</a></li>
-                <li><a href="#security" className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">Security</a></li>
-                <li><a href="#compliance" className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">Compliance</a></li>
+                <li><a href="#privacy" className="text-gray-400 hover:text-primary transition-colors text-sm">Privacy Policy</a></li>
+                <li><a href="#terms" className="text-gray-400 hover:text-primary transition-colors text-sm">Terms of Service</a></li>
+                <li><a href="#security" className="text-gray-400 hover:text-primary transition-colors text-sm">Security</a></li>
+                <li><a href="#compliance" className="text-gray-400 hover:text-primary transition-colors text-sm">Compliance</a></li>
               </ul>
             </motion.div>
 
@@ -125,16 +125,16 @@ export default function Footer() {
             >
               <h4 className="font-bold text-white mb-4">Support</h4>
               <ul className="space-y-3">
-                <li><a href="#" className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">Documentation</a></li>
-                <li><a href="#" className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">API Docs</a></li>
-                <li><a href="#faq" className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">FAQ</a></li>
-                <li><a href="#" className="text-gray-400 hover:text-[#16A34A] transition-colors text-sm">Status Page</a></li>
+                <li><a href="#" className="text-gray-400 hover:text-primary transition-colors text-sm">Documentation</a></li>
+                <li><a href="#" className="text-gray-400 hover:text-primary transition-colors text-sm">API Docs</a></li>
+                <li><a href="#faq" className="text-gray-400 hover:text-primary transition-colors text-sm">FAQ</a></li>
+                <li><a href="#" className="text-gray-400 hover:text-primary transition-colors text-sm">Status Page</a></li>
               </ul>
             </motion.div>
           </motion.div>
 
           {/* Divider */}
-          <div className="h-px bg-gradient-to-r from-transparent via-[#16A34A]/20 to-transparent mb-8" />
+          <div className="h-px bg-gradient-to-r from-transparent via-primary/20 to-transparent mb-8" />
 
           {/* Bottom Section */}
           <motion.div
@@ -147,9 +147,9 @@ export default function Footer() {
               <p>&copy; 2024 AlbinoLabs. All rights reserved.</p>
             </div>
             <div className="flex gap-6">
-              <a href="#privacy" className="hover:text-[#16A34A] transition-colors">Privacy</a>
-              <a href="#terms" className="hover:text-[#16A34A] transition-colors">Terms</a>
-              <a href="#compliance" className="hover:text-[#16A34A] transition-colors">Compliance</a>
+              <a href="#privacy" className="hover:text-primary transition-colors">Privacy</a>
+              <a href="#terms" className="hover:text-primary transition-colors">Terms</a>
+              <a href="#compliance" className="hover:text-primary transition-colors">Compliance</a>
             </div>
           </motion.div>
         </div>
@@ -160,7 +160,7 @@ export default function Footer() {
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         transition={{ duration: 0.6 }}
-        className="bg-[#0F1419] py-6 border-t border-[#16A34A]/10"
+        className="bg-dark-footer py-6 border-t border-primary/10"
       >
         <div className="container-max flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-8 text-xs text-gray-500">
           <div className="flex items-center gap-1">✓ SOC 2 Compliant</div>

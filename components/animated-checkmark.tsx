@@ -24,7 +24,7 @@ export default function AnimatedCheckmark() {
       animate="visible"
       className="w-6 h-6"
     >
-      <Check className="text-[#00A86B] w-full h-full" strokeWidth={3} />
+      <Check className="text-primary w-full h-full" strokeWidth={3} />
     </motion.div>
   )
 }

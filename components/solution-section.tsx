@@ -21,7 +21,7 @@ const FEATURES = [
 
 export default function SolutionSection() {
   return (
-    <section className="py-16 sm:py-24 md:py-32 bg-gradient-to-br from-[#16A34A] via-[#15803D] to-[#10B981] text-white overflow-hidden relative">
+    <section className="py-16 sm:py-24 md:py-32 bg-gradient-to-br from-primary via-primary-hover to-primary-end text-white overflow-hidden relative">
       {/* Background elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-10">
         <div className="absolute -top-40 right-0 w-96 h-96 bg-white rounded-full blur-3xl" />
@@ -138,7 +138,7 @@ export default function SolutionSection() {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="inline-flex items-center gap-2 px-8 py-4 bg-white text-[#16A34A] rounded-lg font-semibold hover:bg-gray-100 transition-all shadow-lg hover:shadow-xl"
+            className="inline-flex items-center gap-2 px-8 py-4 bg-white text-primary rounded-lg font-semibold hover:bg-gray-100 transition-all shadow-lg hover:shadow-xl"
           >
             Watch Demo
             <ArrowRight size={20} />

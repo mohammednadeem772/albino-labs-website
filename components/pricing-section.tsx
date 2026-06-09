@@ -67,7 +67,7 @@ const PRICING_TIERS = [
 
 export default function PricingSection() {
   return (
-    <section className="bg-gradient-to-b from-white via-[#FAFBFF] to-white overflow-hidden">
+    <section className="bg-gradient-to-b from-white via-surface-alt to-white overflow-hidden">
       <div className="container-max">
         <PricingCard
           plans={PRICING_TIERS}

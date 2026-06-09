@@ -56,7 +56,7 @@ export default function ScrollToTop() {
           whileHover={{ scale: 1.1, y: -4 }}
           whileTap={{ scale: 0.95 }}
           onClick={handleClick}
-          className="fixed bottom-6 sm:bottom-8 right-4 sm:right-6 lg:right-8 z-40 w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-[#16A34A] to-[#10B981] rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transition-all duration-300 group overflow-hidden"
+          className="fixed bottom-6 sm:bottom-8 right-4 sm:right-6 lg:right-8 z-40 w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br from-primary to-primary-end rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transition-all duration-300 group overflow-hidden"
           aria-label="Scroll to top"
         >
           {/* Ripple effects */}

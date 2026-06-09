@@ -70,11 +70,11 @@ const itemVariants = {
 
 export default function TrustCredibilitySection() {
   return (
-    <section className="py-20 sm:py-28 md:py-40 bg-gradient-to-b from-white via-[#F0FDF4] to-white overflow-hidden relative">
+    <section className="py-20 sm:py-28 md:py-40 bg-gradient-to-b from-white via-primary-light to-white overflow-hidden relative">
       {/* Background animated elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <div className="absolute -top-40 -right-40 w-80 h-80 sm:w-96 sm:h-96 bg-[#16A34A]/5 rounded-full blur-3xl" />
-        <div className="absolute -bottom-32 -left-32 w-72 h-72 sm:w-80 sm:h-80 bg-[#10B981]/5 rounded-full blur-3xl" />
+        <div className="absolute -top-40 -right-40 w-80 h-80 sm:w-96 sm:h-96 bg-primary/5 rounded-full blur-3xl" />
+        <div className="absolute -bottom-32 -left-32 w-72 h-72 sm:w-80 sm:h-80 bg-primary-end/5 rounded-full blur-3xl" />
       </div>
 
       <div className="container-max relative z-10">
@@ -89,16 +89,16 @@ export default function TrustCredibilitySection() {
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-[#ECFDF5] to-[#D1FAE5] border border-[#A7F3D0] mb-6 sm:mb-8 shadow-sm"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-primary-light to-primary-lighter border border-primary-muted mb-6 sm:mb-8 shadow-sm"
           >
-            <span className="text-xs sm:text-sm font-semibold text-[#16A34A] uppercase tracking-wider">Enterprise-Grade</span>
+            <span className="text-xs sm:text-sm font-semibold text-primary uppercase tracking-wider">Enterprise-Grade</span>
           </motion.div>
 
           <h2 className="heading-section mb-6 sm:mb-8 px-2">
-            Built for <span className="bg-gradient-to-r from-[#16A34A] to-[#10B981] bg-clip-text text-transparent">Trust & Scale</span>
+            Built for <span className="bg-gradient-to-r from-primary to-primary-end bg-clip-text text-transparent">Trust & Scale</span>
           </h2>
 
-          <p className="body-lg max-w-3xl mx-auto px-4 text-[#6B7280]">
+          <p className="body-lg max-w-3xl mx-auto px-4 text-muted">
             Enterprise-grade infrastructure with security, isolation, and compliance built into every layer. Trusted by 500+ clinics worldwide.
           </p>
         </motion.div>
@@ -120,32 +120,32 @@ export default function TrustCredibilitySection() {
                 whileHover={{ y: -8, transition: { duration: 0.3 } }}
                 className="group"
               >
-                <div className="relative h-full bg-white rounded-2xl p-8 border border-[#E5E7EB] hover:border-[#16A34A]/40 shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col">
+                <div className="relative h-full bg-white rounded-2xl p-8 border border-border hover:border-primary/40 shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden flex flex-col">
                   {/* Animated gradient background on hover */}
                   <div className={`absolute inset-0 bg-gradient-to-br ${item.color} opacity-0 group-hover:opacity-30 transition-opacity duration-300 -z-10`} />
 
                   {/* Top accent line */}
-                  <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#16A34A] to-[#10B981] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
+                  <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary to-primary-end transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" />
 
                   {/* Icon container with gradient */}
                   <motion.div
                     className={`mb-6 inline-flex h-16 w-16 items-center justify-center rounded-xl bg-gradient-to-br ${item.color} shadow-md group-hover:shadow-lg transition-all duration-300`}
                     whileHover={{ scale: 1.15, rotate: 8 }}
                   >
-                    <Icon size={32} className="text-[#16A34A] group-hover:text-[#10B981] transition-colors" />
+                    <Icon size={32} className="text-primary group-hover:text-primary-end transition-colors" />
                   </motion.div>
 
                   {/* Content */}
-                  <h3 className="heading-feature mb-3 group-hover:text-[#16A34A] transition-colors">
+                  <h3 className="heading-feature mb-3 group-hover:text-primary transition-colors">
                     {item.title}
                   </h3>
-                  <p className="body-sm text-[#6B7280] flex-grow">
+                  <p className="body-sm text-muted flex-grow">
                     {item.description}
                   </p>
 
                   {/* Subtle indicator */}
                   <motion.div
-                    className="mt-6 flex items-center text-[#16A34A] text-sm font-semibold gap-2 opacity-0 group-hover:opacity-100 transition-opacity"
+                    className="mt-6 flex items-center text-primary text-sm font-semibold gap-2 opacity-0 group-hover:opacity-100 transition-opacity"
                     initial={{ opacity: 0, x: -10 }}
                     whileHover={{ x: 4 }}
                   >
@@ -165,7 +165,7 @@ export default function TrustCredibilitySection() {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="text-center"
         >
-          <p className="text-[#6B7280] mb-6 text-base sm:text-lg">
+          <p className="text-muted mb-6 text-base sm:text-lg">
             Ready to experience enterprise-grade healthcare management?
           </p>
           <motion.button
