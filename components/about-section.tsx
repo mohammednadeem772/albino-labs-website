@@ -51,7 +51,7 @@ export default function AboutSection() {
               AlbinoLabs was founded by healthcare technologists who witnessed firsthand the chaos of fragmented clinic operations. We saw doctors spending hours on paperwork instead of patient care, inventory getting lost in spreadsheets, and vital data scattered across incompatible systems.
             </p>
             <p className="body-lg text-muted mb-8">
-              Today, 500+ clinics and hospitals across India trust AlbinoLabs to manage their entire operations—from patient intake to prescriptions to pharmacy inventory. We've helped healthcare providers reclaim thousands of hours and focus on what matters: better patient care.
+              Today, 500+ clinics and hospitals across India trust AlbinoLabs to manage their entire operations—from patient intake to prescriptions to pharmacy inventory. We&apos;ve helped healthcare providers reclaim thousands of hours and focus on what matters: better patient care.
             </p>
 
             {/* Stats */}

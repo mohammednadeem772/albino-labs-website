@@ -127,7 +127,7 @@ export default function TestimonialsSection() {
 
                 {/* Quote Text */}
                 <p className="text-muted leading-relaxed mb-6 flex-grow italic">
-                  "{testimonial.content}"
+                  &quot;{testimonial.content}&quot;
                 </p>
 
                 {/* Divider */}

@@ -163,7 +163,7 @@ export default function SecuritySection() {
           className="text-center"
         >
           <p className="text-muted mb-6 text-base sm:text-lg">
-            Need compliance certification details? Let's discuss security requirements.
+            Need compliance certification details? Let&apos;s discuss security requirements.
           </p>
           <motion.button
             whileHover={{ scale: 1.05 }}

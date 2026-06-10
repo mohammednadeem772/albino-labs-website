@@ -197,7 +197,7 @@ export default function TeamSection() {
             Interested in joining our team?
           </h3>
           <p className="text-muted mb-6 text-sm sm:text-base md:text-lg">
-            We're always looking for talented individuals passionate about healthcare innovation.
+            We&apos;re always looking for talented individuals passionate about healthcare innovation.
           </p>
           <motion.button
             whileHover={{ scale: 1.05 }}

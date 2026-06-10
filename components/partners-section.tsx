@@ -43,7 +43,7 @@ export default function PartnersSection() {
           <p className="text-xs sm:text-sm font-semibold text-primary uppercase tracking-wider mb-4">Designed For</p>
           <h2 className="heading-section mb-6">Clinics of All Types</h2>
           <p className="body-lg max-w-3xl mx-auto text-muted">
-            Whether you're a solo practitioner or running a multi-location network, AlbinoLabs scales to your clinic's needs
+            Whether you&apos;re a solo practitioner or running a multi-location network, AlbinoLabs scales to your clinic&apos;s needs
           </p>
         </motion.div>
 

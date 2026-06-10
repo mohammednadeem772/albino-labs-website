@@ -55,7 +55,7 @@ export default function FinalCTASection() {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="text-base sm:text-lg md:text-xl font-light mb-8 sm:mb-10 leading-relaxed text-white/90"
           >
-            Join 500+ healthcare providers who've already streamlined their operations, reduced admin work by 67%, and improved patient satisfaction by 45%.
+            Join 500+ healthcare providers who&apos;ve already streamlined their operations, reduced admin work by 67%, and improved patient satisfaction by 45%.
           </motion.p>
 
           {/* CTA Buttons */}

@@ -141,7 +141,7 @@ export default function ProblemSection() {
         >
           <div className="flex items-center justify-center gap-2 mb-4">
             <Users size={24} className="text-red-600" />
-            <span className="text-lg font-semibold text-red-700">Don't let inefficiency hold you back</span>
+            <span className="text-lg font-semibold text-red-700">Don&apos;t let inefficiency hold you back</span>
           </div>
           <p className="text-muted text-lg mb-6 max-w-2xl mx-auto">
             AlbinoLabs solves all these challenges with a unified, modern platform built for clinics. See the difference today.

@@ -53,7 +53,7 @@ export default function ContactSupportModal({ isOpen, onClose }: ContactSupportM
 
               <div className="relative pr-8">
                 <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-1 sm:mb-2">Get in Touch</h2>
-                <p className="text-sm sm:text-base text-white/80">We're here to help. Reach out to our support team.</p>
+                <p className="text-sm sm:text-base text-white/80">We&apos;re here to help. Reach out to our support team.</p>
               </div>
             </div>
 

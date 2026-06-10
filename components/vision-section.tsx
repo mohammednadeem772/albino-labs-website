@@ -95,7 +95,7 @@ export default function VisionSection() {
           className="text-center bg-gradient-to-r from-primary-light via-primary-lighter to-primary-light rounded-xl sm:rounded-2xl p-8 sm:p-12 border border-primary-muted shadow-lg"
         >
           <h3 className="text-2xl sm:text-3xl font-bold text-dark mb-3 sm:mb-4">
-            Join Us in Shaping Healthcare's Future
+            Join Us in Shaping Healthcare&apos;s Future
           </h3>
           <p className="text-muted mb-6 text-sm sm:text-base md:text-lg max-w-2xl mx-auto">
             Be part of a mission to transform healthcare delivery through innovative technology and human-centered design.
